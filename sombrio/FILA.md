@@ -24,7 +24,7 @@ Horário: 19h America/Sao_Paulo, 1 por dia a partir de 18/12/2026
 
 Nada publicado ainda.
 
-## TikTok — rascunhos vidIQ, 2 por dia (12h e 19h) — aguardando aprovação
+## TikTok — rascunhos vidIQ, 2 por dia (12h e 19h) — AGENDADOS (ep 1 e 2 publicados 18/12 ~05h: tiktok.com/@turmadosombrio/video/7720549926236704007 e 7720549903851736328)
 1 ea35f3e1-6d9d-4ba6-a2e7-f9235783a78b rev 66c90184 — 18/12 12h
 2 8ece8dd2-7505-4d2c-9947-9a8ca42b59ca rev 79d27ced — 18/12 19h
 3 029ba897-7384-489e-b340-965b689966c2 rev 641da34b — 19/12 12h
