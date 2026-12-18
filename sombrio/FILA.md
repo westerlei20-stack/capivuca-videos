@@ -40,3 +40,20 @@ Nada publicado ainda.
 13 0483ae4b-434d-471e-aed9-15f9bdf200dd rev c7894878 — 24/12 12h
 14 fa8ab6b3-6b3d-44c8-9fd4-3f756304b5b0 rev 6e35db91 — 24/12 19h
 15 d43d9104-99d1-4eaa-871c-bdbe70aa9765 rev 43230815 — 25/12 12h
+
+## YouTube @turmadosombrio (UCxvZs320-U_dapAyEYIoLlQ) — rascunhos vidIQ, aguardando aprovação (18/12)
+1 bf959a28-a16f-4b1f-9bf4-eaf50d61f99d rev 422f7b54 — 19/12 12h
+2 bdcf5063-096b-4eed-a8de-c37d11fd004d rev 1bc1bc7e — 19/12 19h
+3 58ffbff3-c9ae-4c3a-b285-9fabd3bb509f rev e218e547 — 20/12 12h
+4 fc7d0bd9-a4be-4585-a1d1-90f6f00f0f33 rev 9d5b34ad — 20/12 19h
+5 3d5d44f3-eb3f-4df6-9526-3b6252fded9d rev 3ebc3a2b — 21/12 12h
+6 5c19c58e-2bc0-44dc-8358-bd0dfd8dc6d5 rev e8410c79 — 21/12 19h
+7 2e1d42d1-208f-4cc5-9013-e92a110b81ed rev dcfa9aa7 — 22/12 12h
+8 38c10d3c-5428-4e1a-8476-d90e56e8177a rev 0ad697ed — 22/12 19h
+9 286965cd-ece8-4d78-babf-4777e0c8eedd rev 0999fdf8 — 23/12 12h
+10 8b5c604b-47c9-4997-8642-abf8c454df56 rev 28ee344b — 23/12 19h
+11 85a74505-f08c-400d-9add-732cb052b782 rev 694ffdc0 — 24/12 12h
+12 ad7d9f87-731b-4ae9-a9f9-10ad1685db80 rev 201b50c6 — 24/12 19h
+13 4ebc5578-b909-4348-aedc-f3885e9b98c8 rev 80be4b9b — 25/12 12h
+14 e4fd882b-8cbe-4308-b769-a95ec7aa0e94 rev 721f49f7 — 25/12 19h
+15 9331f27b-efee-43df-bee6-eae4ab25dd86 rev 9b5db217 — 26/12 12h
