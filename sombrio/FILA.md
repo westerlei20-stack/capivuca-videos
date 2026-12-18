@@ -23,3 +23,20 @@ Horário: 19h America/Sao_Paulo, 1 por dia a partir de 18/12/2026
 | 15 | 01/01 | 15-robo-leo.mp4 | d86259c4-1f9b-4e58-94ba-dd7accdf80ff | O ROBÔ do Leo saiu de controle 🤖 |
 
 Nada publicado ainda.
+
+## TikTok — rascunhos vidIQ (público, comentários on, música aceita, selo IA) — aguardando aprovação
+1 ea35f3e1-6d9d-4ba6-a2e7-f9235783a78b rev 43dbeec9 — 18/12 19h
+2 8ece8dd2-7505-4d2c-9947-9a8ca42b59ca rev daeb9c36 — 19/12
+3 029ba897-7384-489e-b340-965b689966c2 rev 95e70e77 — 20/12
+4 6dc5edc2-5a0b-4216-8132-0bd48a7735c5 rev 2fc2aec4 — 21/12
+5 018f5d89-fe75-470d-a7a1-35c18caeadee rev a6594e7a — 22/12
+6 17b35f57-93c7-4c7d-b11f-839750b5920a rev 911fb102 — 23/12
+7 0cdded29-85b6-4b82-9b43-ea2e016a0543 rev 21f30e8b — 24/12
+8 848363f0-c6bd-47db-91f8-94308cf6a415 rev 2132d534 — 25/12
+9 e60bd933-1d4d-4261-b032-94b77536f60c rev 2b5d49f5 — 26/12
+10 85673d43-b69a-4643-b2d9-60d54f0854ca rev e0bcb333 — 27/12
+11 b0ca6f83-fe7d-455a-9168-9ac8de947671 rev 58d008ba — 28/12
+12 ec7ea3a3-6046-4353-a8cb-16b3d22fc938 rev 2f71f6ce — 29/12
+13 0483ae4b-434d-471e-aed9-15f9bdf200dd rev e6492127 — 30/12
+14 fa8ab6b3-6b3d-44c8-9fd4-3f756304b5b0 rev 04bc7e42 — 31/12
+15 d43d9104-99d1-4eaa-871c-bdbe70aa9765 rev 1461dc18 — 01/01
