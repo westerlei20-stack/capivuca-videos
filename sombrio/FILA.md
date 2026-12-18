@@ -41,7 +41,7 @@ Nada publicado ainda.
 14 fa8ab6b3-6b3d-44c8-9fd4-3f756304b5b0 rev 6e35db91 — 24/12 19h
 15 d43d9104-99d1-4eaa-871c-bdbe70aa9765 rev 43230815 — 25/12 12h
 
-## YouTube @turmadosombrio (UCxvZs320-U_dapAyEYIoLlQ) — rascunhos vidIQ, aguardando aprovação (18/12)
+## YouTube @turmadosombrio (UCxvZs320-U_dapAyEYIoLlQ) — rascunhos vidIQ, APROVADOS 18/12; ep 1 enviado (youtube.com/watch?v=wTEC-CbjyUA), resto pela tarefa diária (3 por dia)
 1 bf959a28-a16f-4b1f-9bf4-eaf50d61f99d rev 422f7b54 — 19/12 12h
 2 bdcf5063-096b-4eed-a8de-c37d11fd004d rev 1bc1bc7e — 19/12 19h
 3 58ffbff3-c9ae-4c3a-b285-9fabd3bb509f rev e218e547 — 20/12 12h
