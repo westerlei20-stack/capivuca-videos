@@ -40,3 +40,9 @@ Nada publicado ainda.
 13 0483ae4b-434d-471e-aed9-15f9bdf200dd rev c7894878 — 24/12 12h
 14 fa8ab6b3-6b3d-44c8-9fd4-3f756304b5b0 rev 6e35db91 — 24/12 19h
 15 d43d9104-99d1-4eaa-871c-bdbe70aa9765 rev 43230815 — 25/12 12h
+
+## Situação em 21/12/2026
+TikTok @turmadosombrio desconectou do vidIQ em 19/12 ("Reconnect TikTok to publish").
+Falharam: ep 5 (19/12 12h), 6 (19/12 19h), 7 (20/12 12h), 8 (20/12 19h).
+Ep 9-15 seguem agendados (21/12 a 24/12), mas só saem se o dono reconectar o TikTok antes.
+Depois de reconectar: reenviar as falhas pelo vidiq_social_post_publish com o publicationId da falha (grátis).
