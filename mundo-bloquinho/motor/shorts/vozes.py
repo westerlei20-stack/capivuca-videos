@@ -1,0 +1,33 @@
+"""Gera as vozes e a linha do tempo de um Short: python3 vozes.py DIR  (DIR/roteiro.json = [[quem, texto, pausa_depois], ...])"""
+import sys, os, json, subprocess
+sys.path.insert(0, "/home/claude/canal")
+import kk, soundfile as sf, numpy as np
+
+D = sys.argv[1]
+VOZ = {"narr": (42, 1.0, .95), "tuca": (43, 1.22, 1.0), "lili": (42, 1.12, 1.0), "prefeito": (44, .97, 1.0)}
+SR = 24000
+rot = json.load(open(os.path.join(D, "roteiro.json")))
+os.makedirs(os.path.join(D, "vozes"), exist_ok=True)
+t = 0.6
+falas = []
+for i, (quem, txt, pausa) in enumerate(rot):
+    sid, pitch, vel = VOZ[quem]
+    f0, f1 = f"vozes/{i:02d}_raw.wav", f"vozes/{i:02d}.wav"
+    sf.write(os.path.join(D, f0), kk.gen(txt, sid=sid, speed=vel), SR)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(D, f0), "-af",
+                    f"asetrate={int(SR * pitch)},aresample={SR},atempo={1 / pitch:.4f}", os.path.join(D, f1)], check=True)
+    d = len(sf.read(os.path.join(D, f1))[0]) / SR
+    falas.append(dict(i=i, quem=quem, texto=txt, ini=round(t, 3), fim=round(t + d, 3), arq=f1, cena="x"))
+    t += d + 0.3 + pausa
+total = t + 1.2
+voz = np.zeros(int(SR * total) + SR)
+for l in falas:
+    b = sf.read(os.path.join(D, l["arq"]))[0]
+    s = int(l["ini"] * SR)
+    voz[s:s + len(b)] += b
+voz = voz[:int(SR * total)]
+voz /= np.abs(voz).max() / .9
+sf.write(os.path.join(D, "voz.wav"), voz.astype(np.float32), SR)
+json.dump(dict(total=round(total, 3), cenas={"x": [0, round(total, 3)]}, falas=falas), open(os.path.join(D, "tempo.json"), "w"),
+          ensure_ascii=False, indent=1)
+print(D, round(total, 1), "s")
