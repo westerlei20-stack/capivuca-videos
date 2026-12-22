@@ -1,0 +1,13 @@
+[["narr","Hoje é dia de ensinar truques para o Biscoito!",0.3,"treino"],
+ ["lili","Biscoito, senta!",0.6,"treino"],
+ ["narr","E o Biscoito sentou direitinho.",0.3,"treino"],
+ ["tuca","Muito bem! Agora, dá a pata!",0.6,"treino"],
+ ["narr","Ele deu a pata e ganhou um carinho.",0.3,"treino"],
+ ["lili","Agora o mais difícil: pular o bambolê!",0.5,"pulo"],
+ ["narr","Um, dois, três... e o Biscoito pulou!",0.5,"pulo"],
+ ["prefeito","Que cachorro esperto! Deixa eu tentar também!",0.3,"pulo"],
+ ["narr","O Prefeito pulou... e ficou entalado no bambolê!",0.5,"pulo"],
+ ["prefeito","Ops! Acho que o bambolê é pequeno demais!",0.3,"pulo"],
+ ["tuca","A gente ajuda! Puxa, Lili!",0.6,"fim"],
+ ["narr","E todo mundo riu junto na praça.",0.3,"fim"],
+ ["lili","O Biscoito é o campeão dos truques!",0.4,"fim"]]

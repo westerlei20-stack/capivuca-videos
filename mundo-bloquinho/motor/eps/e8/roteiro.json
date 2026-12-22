@@ -1,0 +1,12 @@
+[["narr","Hoje tem show de talentos no palco da praça!",0.3,"show"],
+ ["prefeito","Senhoras e senhores, o primeiro artista é... o Tuca!",0.4,"show"],
+ ["tuca","Eu vou fazer a dança do robô! Bip, bop!",0.4,"show"],
+ ["narr","O Tuca dançou mexendo os braços pra cima e pra baixo.",0.5,"show"],
+ ["prefeito","Muito bem! Agora, a Lili!",0.3,"show"],
+ ["lili","Eu vou dar estrelinhas! Uma, duas, três!",0.4,"show"],
+ ["narr","A plateia aplaudiu muito!",0.4,"show"],
+ ["prefeito","E o último artista é... o Biscoito!",0.4,"show"],
+ ["narr","O Biscoito subiu no palco e girou, girou, girou!",0.5,"show"],
+ ["tuca","E agora, quem ganhou, Prefeito?",0.3,"premio"],
+ ["prefeito","Todos vocês! Hoje, todo mundo é campeão!",0.4,"premio"],
+ ["lili","Viva! Mais um show amanhã?",0.3,"premio"]]

@@ -13,8 +13,8 @@ NOMES = {"tuca": "Tuca", "lili": "Lili", "prefeito": "Prefeito Bigode"}
 DIR = os.environ["SHORT_DIR"]
 TEMPO = json.load(open(os.path.join(DIR, "tempo.json")))
 OUT = os.path.join(DIR, "r")
-RES = (540, 960)
-SAMPLES = int(os.environ.get("AMOSTRAS", "8"))
+RES = (854, 480) if os.environ.get("FORMATO") == "h" else (540, 960)
+SAMPLES = int(os.environ.get("AMOSTRAS", "4"))
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
@@ -208,8 +208,10 @@ class Boneco:
         self.pose()
 
     def pose(self, perna=0.0, bracos="baixo", boca="sorriso", coroa=False, rodo=False):
-        self.pernas[0].rotation_euler = (math.radians(35 * perna), 0, 0)
-        self.pernas[1].rotation_euler = (math.radians(-35 * perna), 0, 0)
+        self._p = dict(perna=perna, bracos=bracos, boca=boca, coroa=coroa, rodo=rodo)
+        pp = perna if abs(perna) <= 1.2 else 0.0  # valores grandes = tempo (só para o aceno)
+        self.pernas[0].rotation_euler = (math.radians(35 * pp), 0, 0)
+        self.pernas[1].rotation_euler = (math.radians(-35 * pp), 0, 0)
         if bracos == "cima":
             b = [(0, math.radians(160), 0), (0, math.radians(-160), 0)]
         elif bracos == "aceno":
@@ -373,6 +375,7 @@ def camera(pos, alvo, lente=35):
 
 def foco(b, lado=0.0, dist=4.6, lente=40, alt=1.9):
     """câmera em plano médio de frente para o rosto do boneco"""
+    bpy.context.view_layer.update()
     h = b.cabeca_mundo()
     ang = b.raiz.rotation_euler[2] + math.radians(lado)
     d = Vector((math.sin(ang), -math.cos(ang), 0))
@@ -442,6 +445,8 @@ def mostra(b, *a, **k):
         if o.type == "MESH":
             o.hide_render = False
     b.por(*a, **k)
+    if getattr(b, "_p", None):
+        b.pose(**b._p)
 
 
 def multidao(cx, cy, olha, n=8, sp=1.3, t=0):
@@ -486,3 +491,22 @@ def render(path):
     bpy.ops.render.render(write_still=True)
 
 
+
+
+def cena_de(t):
+    """nome da cena atual e o tempo dentro dela"""
+    for k, (a, b) in CENAS.items():
+        if a <= t < b:
+            return k, t - a
+    k = list(CENAS)[-1]
+    return k, t - CENAS[k][0]
+
+
+def anda(b, t, t0, t1, p0, p1, olha=None, z=0.0):
+    """anda de p0 até p1 entre t0 e t1 (antes fica em p0, depois em p1)"""
+    k = ease((t - t0) / max(.01, t1 - t0))
+    x, y = lerp(p0[0], p1[0], k), lerp(p0[1], p1[1], k)
+    if olha is None:
+        olha = math.degrees(math.atan2(p1[0] - p0[0], -(p1[1] - p0[1]))) if 0 < k < 1 else None
+    mostra(b, x, y, z=z, olha=olha if olha is not None else 0)
+    return 0 < (t - t0) / max(.01, t1 - t0) < 1

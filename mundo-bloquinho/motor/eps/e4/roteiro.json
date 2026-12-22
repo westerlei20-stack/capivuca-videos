@@ -1,0 +1,13 @@
+[["narr","Manhã de Natal! Tinha um presente gigante no meio da praça.",0.3,"manha"],
+ ["tuca","Uau! Que caixa enorme! Para quem será?",0.3,"manha"],
+ ["lili","Olha o cartão: para a Cidade Bloquinho!",0.3,"manha"],
+ ["prefeito","Um presente para a cidade toda? Vamos abrir juntos!",0.6,"manha"],
+ ["narr","Mas, antes de abrir... a caixa pulou sozinha!",0.3,"abre"],
+ ["tuca","Ela mexeu! Tem alguma coisa aí dentro!",0.3,"abre"],
+ ["lili","Será um robô? Ou um dinossauro?",0.4,"abre"],
+ ["narr","Eles puxaram a fita, bem devagarinho...",0.9,"abre"],
+ ["narr","E de dentro saiu... um cachorrinho!",0.5,"abre"],
+ ["lili","Que fofinho! Ele precisa de um nome!",0.3,"nome"],
+ ["tuca","Que tal... Biscoito?",0.5,"nome"],
+ ["lili","Ele gostou! Seja bem-vindo, Biscoito!",0.3,"nome"],
+ ["prefeito","Agora a cidade tem um mascote! Feliz Natal!",0.4,"nome"]]

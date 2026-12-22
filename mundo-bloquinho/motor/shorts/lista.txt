@@ -1,0 +1,13 @@
+h|../eps/e2|O MISTÉRIO DO|SORVETE SUMIDO!|Ep2_O_misterio_do_sorvete_sumido.mp4
+h|../eps/e3|A ÁRVORE|DE NATAL!|Ep3_A_arvore_de_Natal_da_praca.mp4
+h|../eps/e4|O PRESENTE|GIGANTE!|Ep4_O_presente_de_Natal_gigante.mp4
+h|../eps/e5|A GRANDE|CORRIDA!|Ep5_A_grande_corrida_de_carrinhos.mp4
+v|s5|PEGA A BOLA,|BISCOITO!|Short5_O_Biscoito_pegou_a_cartola.mp4
+h|../eps/e6|PIQUENIQUE|COM ARCO-ÍRIS!|Ep6_Piquenique_com_arco_iris.mp4
+v|s6|QUEM É O|MAIS ALTO?|Short6_Quem_e_o_mais_alto.mp4
+h|../eps/e7|OS TRUQUES|DO BISCOITO!|Ep7_Os_truques_do_Biscoito.mp4
+v|s7|PULA NA|POÇA!|Short7_Pula_na_poca.mp4
+h|../eps/e8|SHOW DE|TALENTOS!|Ep8_Show_de_talentos.mp4
+v|s8|BRINCADEIRA|DE ESTÁTUA!|Short8_Brincadeira_de_estatua.mp4
+h|../eps/e9|FESTA DE|ANO NOVO!|Ep9_Festa_de_Ano_Novo.mp4
+v|s9|DESEJOS DE|ANO NOVO!|Short9_Desejos_de_Ano_Novo.mp4

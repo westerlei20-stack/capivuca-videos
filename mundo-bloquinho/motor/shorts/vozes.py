@@ -10,14 +10,17 @@ rot = json.load(open(os.path.join(D, "roteiro.json")))
 os.makedirs(os.path.join(D, "vozes"), exist_ok=True)
 t = 0.6
 falas = []
-for i, (quem, txt, pausa) in enumerate(rot):
+cena_at = "x"
+for i, linha in enumerate(rot):
+    quem, txt, pausa = linha[:3]
+    if len(linha) > 3: cena_at = linha[3]
     sid, pitch, vel = VOZ[quem]
     f0, f1 = f"vozes/{i:02d}_raw.wav", f"vozes/{i:02d}.wav"
     sf.write(os.path.join(D, f0), kk.gen(txt, sid=sid, speed=vel), SR)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(D, f0), "-af",
                     f"asetrate={int(SR * pitch)},aresample={SR},atempo={1 / pitch:.4f}", os.path.join(D, f1)], check=True)
     d = len(sf.read(os.path.join(D, f1))[0]) / SR
-    falas.append(dict(i=i, quem=quem, texto=txt, ini=round(t, 3), fim=round(t + d, 3), arq=f1, cena="x"))
+    falas.append(dict(i=i, quem=quem, texto=txt, ini=round(t, 3), fim=round(t + d, 3), arq=f1, cena=cena_at))
     t += d + 0.3 + pausa
 total = t + 1.2
 voz = np.zeros(int(SR * total) + SR)
@@ -28,6 +31,11 @@ for l in falas:
 voz = voz[:int(SR * total)]
 voz /= np.abs(voz).max() / .9
 sf.write(os.path.join(D, "voz.wav"), voz.astype(np.float32), SR)
-json.dump(dict(total=round(total, 3), cenas={"x": [0, round(total, 3)]}, falas=falas), open(os.path.join(D, "tempo.json"), "w"),
+cenas = {}
+for k, l in enumerate(falas):
+    ini = 0 if k == 0 else round((falas[k - 1]["fim"] + l["ini"]) / 2, 3)
+    if l["cena"] not in cenas: cenas[l["cena"]] = [ini, round(total, 3)]
+    if k and falas[k - 1]["cena"] != l["cena"]: cenas[falas[k - 1]["cena"]][1] = ini
+json.dump(dict(total=round(total, 3), cenas=cenas, falas=falas), open(os.path.join(D, "tempo.json"), "w"),
           ensure_ascii=False, indent=1)
 print(D, round(total, 1), "s")

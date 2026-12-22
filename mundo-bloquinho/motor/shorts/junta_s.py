@@ -4,7 +4,8 @@ from PIL import Image, ImageDraw, ImageFont
 from functools import lru_cache
 
 D, L1, L2, SAIDA = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
-W, H, FPSV, FPS3D = 1080, 1920, 24, 8
+H_ = os.environ.get("FORMATO") == "h"
+W, H, FPSV, FPS3D = (1920, 1080, 24, 8) if H_ else (1080, 1920, 24, 8)
 T = json.load(open(os.path.join(D, "tempo.json")))
 POS = json.load(open(os.path.join(D, "r", "pos.json")))
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -38,8 +39,8 @@ def texto_c(d, cx, cy, txt, tam, cor, c=9):
 def narracao(d, l, t):
     k = ease((t - l["ini"] + .05) / .2)
     tam = int(52 + 14 * k)
-    ls = quebra(l["texto"].upper(), fonte(tam), 960)
-    y0 = 330 - (len(ls) - 1) * tam * .6
+    ls = quebra(l["texto"].upper(), fonte(tam), 1500 if H_ else 960)
+    y0 = (120 if H_ else 330) - (len(ls) - 1) * tam * .6
     for i, x in enumerate(ls):
         texto_c(d, W / 2, y0 + i * tam * 1.2, x, tam, (255, 255, 255), 9)
 
@@ -47,7 +48,7 @@ def narracao(d, l, t):
 def balao(d, l, t, f3d):
     k = ease((t - l["ini"] + .05) / .18)
     f = fonte(52)
-    ls = quebra(l["texto"], f, 820)
+    ls = quebra(l["texto"], f, 1100 if H_ else 820)
     lh = 64
     bw = max(f.getlength(x) for x in ls) + 80
     bh = len(ls) * lh + 56
@@ -56,7 +57,7 @@ def balao(d, l, t, f3d):
     hy = p[1] * H if p and 0 <= p[1] <= 1 else H * .5
     s = .6 + .4 * k
     bx = min(max(hx - bw / 2, 30), W - bw - 30)
-    by = 230
+    by = 70 if H_ else 230
     cx, cy = bx + bw / 2, by + bh / 2
     w2, h2 = bw * s, bh * s
     x0, y0 = cx - w2 / 2, cy - h2 / 2
@@ -89,13 +90,16 @@ def quadro(f):
     if t < 2.6:  # título no começo, embaixo
         k = ease(t / .35) * (1 - ease((t - 2.2) / .4))
         if k > 0:
-            d.rounded_rectangle([60, H - 560, W - 60, H - 300], radius=40, fill=(255, 200, 0, int(235 * k)), outline=(20, 20, 20, int(255 * k)), width=8)
-            texto_c(d, W / 2, H - 475, L1, int(78 * (.75 + .25 * k)), (255, 255, 255), 9)
-            texto_c(d, W / 2, H - 385, L2, int(70 * (.75 + .25 * k)), (255, 70, 70), 9)
+            yb = H - 330 if H_ else H - 560
+            x0 = 420 if H_ else 60
+            d.rounded_rectangle([x0, yb, W - x0, yb + 260], radius=40, fill=(255, 200, 0, int(235 * k)), outline=(20, 20, 20, int(255 * k)), width=8)
+            texto_c(d, W / 2, yb + 85, L1, int(78 * (.75 + .25 * k)), (255, 255, 255), 9)
+            texto_c(d, W / 2, yb + 175, L2, int(70 * (.75 + .25 * k)), (255, 70, 70), 9)
     if t > T["total"] - 2.4:
         k = ease((t - T["total"] + 2.4) / .4)
-        texto_c(d, W / 2, H - 470, "INSCREVA-SE!", int(118 * k) + 1, (255, 70, 70), 12)
-        texto_c(d, W / 2, H - 360, "Mundo Bloquinho", int(70 * k) + 1, (255, 214, 0), 9)
+        ye = H - 250 if H_ else H - 470
+        texto_c(d, W / 2, ye, "INSCREVA-SE!", int(118 * k) + 1, (255, 70, 70), 12)
+        texto_c(d, W / 2, ye + 110, "Mundo Bloquinho", int(70 * k) + 1, (255, 214, 0), 9)
     img.alpha_composite(ov)
     return img.convert("RGB")
 

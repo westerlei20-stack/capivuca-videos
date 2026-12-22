@@ -1,0 +1,13 @@
+[["narr","Hoje é dia da grande corrida de carrinhos!",0.3,"largada"],
+ ["prefeito","Corredores, preparem-se! Um, dois, três... já!",0.4,"largada"],
+ ["narr","Tuca e Lili saíram a toda velocidade!",0.3,"corrida"],
+ ["tuca","Vrum, vrum! Eu vou ganhar!",0.3,"corrida"],
+ ["lili","Não vai não! Eu estou chegando!",0.4,"corrida"],
+ ["narr","Mas, de repente, o Biscoito atravessou a pista!",0.2,"corrida"],
+ ["lili","Cuidado, Tuca! Freia!",0.6,"corrida"],
+ ["tuca","Ufa! Paramos a tempo! Tudo bem, Biscoito?",0.4,"corrida"],
+ ["narr","O Biscoito pulou no carrinho da Lili.",0.3,"corrida"],
+ ["lili","Vem com a gente, Biscoito! Vamos juntos!",0.6,"corrida"],
+ ["narr","E os três cruzaram a linha de chegada juntinhos!",0.3,"chegada"],
+ ["prefeito","Empate! Medalha para todo mundo!",0.3,"chegada"],
+ ["tuca","Correr com os amigos é muito mais legal!",0.4,"chegada"]]
