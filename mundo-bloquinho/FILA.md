@@ -1,11 +1,14 @@
-# Mundo Bloquinho (@mundobloquinhokids) — fila de vídeos
-
-Canal: UCH8GXMjjaMDoqTiKj8TPteQ (conta Google: authuser=3 no navegador do app)
-Horário de estreia: 18h (Brasília)
+# Fila – Mundo Bloquinho (@mundobloquinhokids, UCH8GXMjjaMDoqTiKj8TPteQ)
+Horário: todo dia às 18h (Brasília). Conteúdo para crianças: sim.
 
 ## No ar
-- 22/12/2026 — Episódio 1 "O TUCA VIROU PREFEITO POR 1 DIA" (16:9) — https://youtu.be/8-0g4S0HyeE
-- 22/12/2026 — Short 1 "Quem chega primeiro no TROFÉU?" (3D) — https://youtube.com/shorts/JG3b_CGjwnk
+- Episódio 1: Tuca virou prefeito (longo)
+- Short 1: Quem chega primeiro no TROFÉU?
 
-## Aprovados, esperando data
-(vazio)
+## Programados no YouTube
+- 23/12/2026 18h – A TORRE DE SORVETE mais alta da Cidade Bloquinho! (youtube.com/shorts/2ybKVNkmJ9U)
+- 24/12/2026 18h – ESCONDE-ESCONDE na Cidade Bloquinho! (youtube.com/shorts/YRLSlEZnMHA)
+- 25/12/2026 18h – CADÊ A CARTOLA DO PREFEITO?
+
+## Aprovados aguardando envio
+(nenhum) – começar o próximo pacote até 23/12
