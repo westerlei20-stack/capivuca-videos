@@ -24,3 +24,10 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 ## Produção das 10 músicas novas (pedido de 23/12/2026)
 Cada música = 1 vídeo longo + 2 Shorts. Feitas: 1 de 10 (Hora do Banho, código em projeto/v6).
 Temas sugeridos, na ordem: 1 Hora do Banho, 2 Os Números (1 a 5), 3 Fazendinha (sons dos animais), 4 Cabeça e Corpo, 5 As Formas, 6 Bom Dia (rotina da manhã), 7 Vamos Guardar os Brinquedos, 8 Chuva e Arco-íris do Tempo, 9 Frutinhas, 10 Parabéns pro Nino (aniversário).
+
+## Monetização (pedido do dono em 23/12/2026: receber os pagamentos do YouTube)
+Meta para anúncios (canal para crianças): 1.000 inscritos + 4.000 horas de vídeo longo em 12 meses, ou 10 milhões de views de Shorts em 90 dias. Confira na Ajuda do YouTube, os números mudam.
+Quando chegar lá, o dono faz sozinho: app YouTube Studio > Ganhar dinheiro > Inscrever-se > aceitar os termos > criar ou ligar o Google AdSense (nome, endereço, CPF, dados fiscais e banco, digitados só nas páginas do Google) > esperar a carta com PIN do AdSense. Nunca passar esses dados na conversa.
+| Data | Inscritos | Views |
+|---|---|---|
+| 23/12/2026 | 9 | 1.885 |
