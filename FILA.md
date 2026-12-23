@@ -6,7 +6,7 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | Data | Hora | Vídeo | Situação |
 |---|---|---|---|
 | até 22/12 | 17h | Escova, Trenzinho, Onça, Sapo, Macaco, Lavar as Mãos (+2 Shorts), Música das Cores | no ar |
-| 23/12 | 12h | Música para Dormir (Hora de Dormir) | programado |
+| 23/12 | 9h10 | Música para Dormir (Hora de Dormir) eO20e9Hth-g | no ar (publicada antes, a pedido do dono) |
 | 23/12 | 17h | Short Cadê o amarelo | programado |
 | 24/12 | 12h | Short Hora de dormir | programado |
 | 24/12 | 17h | Short Arco-íris | programado |
