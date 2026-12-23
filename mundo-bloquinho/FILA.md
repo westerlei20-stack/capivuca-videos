@@ -1,19 +1,21 @@
 # Fila – Mundo Bloquinho (@mundobloquinhokids, UCH8GXMjjaMDoqTiKj8TPteQ)
-Horário: todo dia às 18h (Brasília). Conteúdo para crianças: sim.
+Horário: episódio 12h e Short 18h (Brasília). Conteúdo para crianças: sim.
+ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita os envios por dia. Quando aparecer "O limite diário de envios foi alcançado", pare e continue no dia seguinte. NÃO envie de novo o que já está na lista do Studio.
 
 ## No ar
 - Episódio 1: Tuca virou prefeito (longo)
 - Short 1: Quem chega primeiro no TROFÉU?
 
 ## Programados no YouTube
-- 23/12/2026 18h – A TORRE DE SORVETE mais alta da Cidade Bloquinho! (youtube.com/shorts/2ybKVNkmJ9U)
+- 23/12 – O MISTÉRIO DO SORVETE SUMIDO (bdSRywWogCE) – PUBLICADO às 8h40 a pedido do dono
+- 23/12 – A TORRE DE SORVETE (2ybKVNkmJ9U) – PUBLICADO às 8h40 a pedido do dono
+- 24/12/2026 12h – A ÁRVORE DE NATAL DA PRAÇA (qpvyWAqHTtQ)
+- 25/12/2026 12h – O PRESENTE DE NATAL GIGANTE (lKZ2cC3VWIE)
+- Cópias repetidas deixadas como PRIVADO (não publicar, o dono decide se apaga): SKwbU6j9QjA (Árvore), JxS81VAGo1U (Presente)
 - 24/12/2026 18h – ESCONDE-ESCONDE na Cidade Bloquinho! (youtube.com/shorts/YRLSlEZnMHA)
 - 25/12/2026 18h – CADÊ A CARTOLA DO PREFEITO?
 
 ## Aprovados aguardando envio (aprovado pelo dono em 23/12/2026 às 03h08 — programar no Studio; títulos e descrições em textos-ate-dia30.md)
-- 23/12 12h – ep2-sorvete-sumido.mp4 – O MISTÉRIO DO SORVETE SUMIDO
-- 24/12 12h – ep3-arvore-natal.mp4 – A ÁRVORE DE NATAL DA PRAÇA
-- 25/12 12h – ep4-presente-gigante.mp4 – O PRESENTE DE NATAL GIGANTE
 - 26/12 12h – ep5-corrida-carrinhos.mp4 – A GRANDE CORRIDA DE CARRINHOS
 - 26/12 18h – short5-biscoito-cartola.mp4 – O BISCOITO PEGOU A CARTOLA DO PREFEITO!
 - 27/12 12h – ep6-piquenique-arco-iris.mp4 – PIQUENIQUE COM CHUVA E ARCO-ÍRIS
