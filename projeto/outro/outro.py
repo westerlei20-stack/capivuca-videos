@@ -41,19 +41,6 @@ def frame(c,t,VW,VH):
     nino(c,xn,yb,s,t,'sing' if fn else 'smile',op=fn,happy=not fn and t>4,hl=(-200,-430+30*sin(t*9)),hr=(165,-150),look=(.5,0))
     pipa(c,xp,yb,s*1.05,t,-1,op=fp,happy=not fp and t>4,wing=.8+.4*sin(t*9))
     joia(c,VW*(.56 if vert else .5),VH*(.31 if vert else .38),(1.3 if vert else 1.4)*k*(1+.08*sin(t*8)),t)
-    lin=None
-    for w,a,d,tx in TM:
-        if a-.1<=t<a+d+.35:lin=tx
-    if t>=TM[-1][1]+TM[-1][2]+.35:lin=None
-    c.select_font_face('Poppins',0,1)
-    if vert:
-        tt=["Curta e siga","a Capivuca!"]
-        for i,l in enumerate(tt):
-            c.set_font_size(110);w=c.text_extents(l)[4];c.move_to((VW-w)/2,260+i*130);c.text_path(l);c.set_line_join(1);c.set_source_rgba(*h('#4A2A9A'));c.set_line_width(30);c.stroke_preserve();c.set_source_rgba(*h('#FFD84A'));c.fill()
-        if lin:caixa(c,VW,VH*.85,lin,54 if len(lin)<30 else 46)
-    else:
-        l="Curta e siga a Capivuca!";c.set_font_size(110);w=c.text_extents(l)[4];c.move_to((VW-w)/2,150);c.text_path(l);c.set_line_join(1);c.set_source_rgba(*h('#4A2A9A'));c.set_line_width(30);c.stroke_preserve();c.set_source_rgba(*h('#FFD84A'));c.fill()
-        if lin:caixa(c,VW,1030,lin,62)
 VW,VH=(1920,1080) if sys.argv[1]=='h' else (1080,1920)
 if len(sys.argv)>3:
     import cv2;ts=[float(x) for x in sys.argv[3:]];im=[]

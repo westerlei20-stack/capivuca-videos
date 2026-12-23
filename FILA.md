@@ -12,7 +12,7 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | 24/12 | 17h | Short Arco-íris | programado |
 | 25/12 | 12h | Short Uma, duas, três estrelas | programado |
 
-## Regra do dono (23/12/2026): todo vídeo LONGO novo (Shorts não) leva a faixa "Não esqueça de deixar seu joinha e seguir nosso canal!" no alto da tela o tempo todo (projeto/faixa.py; LEIA.md) e essa frase com 👍 na 1ª linha da descrição. O 13 já está com a faixa; os Shorts 14 e 15 ficam sem.
+## Regra do dono (23/12/2026): sem frase escrita na tela. Todo vídeo novo (longo e Shorts) termina com 5 s em que o Nino diz "Não esqueça de curtir nosso vídeo" e a Pipa "e de seguir nosso canal!" (projeto/outro). A descrição do vídeo longo começa com "👍 Não esqueça de deixar seu joinha e seguir nosso canal!". 13, 14 e 15 já têm o final. Versões novas dos Shorts já enviados: 2-arco-iris-v2, 11-short-hora-de-dormir-v2, 12-short-estrelas-v2 (1-cade-o-amarelo-v2 não deu tempo). Troca só se o dono confirmar.
 
 ## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes)
 | Data | Hora | Arquivo | Título | Descrição (Shorts: + linha da música completa) |
