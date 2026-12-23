@@ -11,3 +11,9 @@ h|../eps/e8|SHOW DE|TALENTOS!|Ep8_Show_de_talentos.mp4
 v|s8|BRINCADEIRA|DE ESTÁTUA!|Short8_Brincadeira_de_estatua.mp4
 h|../eps/e9|FESTA DE|ANO NOVO!|Ep9_Festa_de_Ano_Novo.mp4
 v|s9|DESEJOS DE|ANO NOVO!|Short9_Desejos_de_Ano_Novo.mp4
+h|../eps/e10|O RELÓGIO|PAROU!|Ep10_O_relogio_da_praca_parou.mp4
+v|s10|QUEM PULA|MAIS ALTO?|Short10_Quem_pula_mais_alto.mp4
+h|../eps/e11|VAMOS PLANTAR|UMA ÁRVORE!|Ep11_Vamos_plantar_uma_arvore.mp4
+v|s11|BOLHAS DE|SABÃO!|Short11_Bolhas_de_sabao.mp4
+h|../eps/e12|CADÊ O|BISCOITO?|Ep12_Cade_o_Biscoito.mp4
+v|s12|ONDE ESTÁ|O OSSO?|Short12_Onde_esta_o_osso.mp4

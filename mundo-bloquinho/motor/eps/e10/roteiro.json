@@ -1,0 +1,12 @@
+[["narr","É o último dia do ano! Todo mundo está esperando a meia-noite.",0.3,"relogio"],
+ ["prefeito","Crianças, olhem o grande relógio da prefeitura!",0.3,"relogio"],
+ ["tuca","Ué... os ponteiros não estão mexendo!",0.3,"relogio"],
+ ["lili","O relógio parou! Sem relógio, como a gente vai contar até o Ano Novo?",0.6,"relogio"],
+ ["narr","Tuca e Lili subiram a escada para ver lá dentro.",0.3,"conserto"],
+ ["tuca","Achei! Tem uma engrenagem solta aqui!",0.3,"conserto"],
+ ["lili","Vamos encaixar juntos. Um, dois... empurra!",0.6,"conserto"],
+ ["narr","Clique! E o relógio voltou a andar!",0.5,"conserto"],
+ ["prefeito","Muito bem, crianças! Agora sim, vamos contar!",0.3,"festa"],
+ ["narr","Dez, nove, oito... três, dois, um!",0.3,"festa"],
+ ["lili","Feliz Ano Novo, Cidade Bloquinho!",0.3,"festa"],
+ ["tuca","Feliz Ano Novo para você também!",0.4,"festa"]]

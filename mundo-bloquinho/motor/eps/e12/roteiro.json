@@ -1,0 +1,12 @@
+[["narr","Que silêncio na praça hoje... cadê o Biscoito?",0.3,"busca"],
+ ["lili","Biscoito! Biscoito! Ele não está em lugar nenhum!",0.3,"busca"],
+ ["tuca","Eu vou procurar na sorveteria!",0.5,"busca"],
+ ["narr","Na sorveteria, só tinha sorvete. Nada de Biscoito.",0.3,"sorv"],
+ ["tuca","Aqui ele não está!",0.4,"sorv"],
+ ["narr","Atrás do palco, só tinha a cartola velha do Prefeito.",0.3,"palco"],
+ ["prefeito","Ué, eu procurei essa cartola a semana toda!",0.5,"palco"],
+ ["lili","Esperem... ouviram isso? Vem de dentro daquela caixa!",0.3,"caixa"],
+ ["narr","Era a caixa de presente do Natal!",0.5,"caixa"],
+ ["tuca","Achamos! O Biscoito estava dormindo na caixa!",0.3,"caixa"],
+ ["lili","Ele gosta tanto dela que virou a casinha dele!",0.3,"caixa"],
+ ["prefeito","Então vamos pintar o nome dele nela!",0.4,"caixa"]]

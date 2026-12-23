@@ -18,3 +18,13 @@ Canal de animação original. Não tem ligação com a Roblox Corporation.
 | 29/12 | 18h | Short8_Brincadeira_de_estatua.mp4 | BRINCADEIRA DE ESTÁTUA! 🕺 #shorts | Quando a Lili falar "estátua", todo mundo para! Será que o Tuca consegue? 😂 |
 | 30/12 | 12h | Ep9_Festa_de_Ano_Novo.mp4 | FESTA DE ANO NOVO NA CIDADE BLOQUINHO 🎆 Historinha 3D \| Mundo Bloquinho | Fogos de artifício só de luz, para o Biscoito não ter medo! Uma festa de Ano Novo cheia de cores. |
 | 30/12 | 18h | Short9_Desejos_de_Ano_Novo.mp4 | DESEJOS DE ANO NOVO ✨ #shorts | Qual é o desejo de cada um para o Ano Novo? Feche os olhos e faça o seu! ✨ |
+
+# Próximos (esperando aprovação)
+| Data | Hora | Arquivo | Título | Descrição (início) |
+|---|---|---|---|---|
+| 31/12 | 12h | Ep10_O_relogio_da_praca_parou.mp4 | O RELÓGIO DA PRAÇA PAROU! ⏰ Historinha 3D \| Mundo Bloquinho | Faltam minutos para o Ano Novo e o grande relógio da prefeitura parou! Tuca e Lili sobem lá em cima para consertar. |
+| 31/12 | 18h | Short10_Quem_pula_mais_alto.mp4 | QUEM PULA MAIS ALTO NO ANO NOVO? 🎆 #shorts | Tuca e Lili apostam quem pula mais alto à meia-noite... mas o Biscoito surpreende todo mundo! 🐶 |
+| 01/01 | 12h | Ep11_Vamos_plantar_uma_arvore.mp4 | VAMOS PLANTAR UMA ÁRVORE! 🌳🍎 Historinha 3D \| Mundo Bloquinho | Primeiro dia do ano! Lili, Tuca e o Biscoito plantam uma sementinha... e olha o que acontece! |
+| 01/01 | 18h | Short11_Bolhas_de_sabao.mp4 | BOLHAS DE SABÃO! 🫧 #shorts | O Biscoito corre atrás das bolhas... até que aparece uma bolha GIGANTE! 🐶 |
+| 02/01 | 12h | Ep12_Cade_o_Biscoito.mp4 | CADÊ O BISCOITO? 🐶🎁 Historinha 3D \| Mundo Bloquinho | O Biscoito sumiu! Tuca, Lili e o Prefeito procuram pela cidade toda... onde será que ele está? |
+| 02/01 | 18h | Short12_Onde_esta_o_osso.mp4 | ONDE ESTÁ O OSSO? 🦴 #shorts | O Biscoito escondeu o osso... e esqueceu onde! Agora tem buraco na praça inteira! 😂 |
