@@ -27,10 +27,13 @@ ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita o
 - 30/12 12h – ep9-festa-ano-novo.mp4 – FESTA DE ANO NOVO NA CIDADE BLOQUINHO
 - 30/12 18h – short9-desejos.mp4 – DESEJOS DE ANO NOVO
 
-## Esperando aprovação do dono (títulos e descrições em textos-ate-dia30.md, seção "Próximos")
+## Aprovados aguardando envio – lote 2 (aprovado pelo dono em 23/12/2026 às 13h36; títulos e descrições em textos-ate-dia30.md, seção "Próximos")
 - 31/12 12h – ep10-relogio-parou.mp4 – O RELÓGIO DA PRAÇA PAROU!
 - 31/12 18h – short10-pula-alto.mp4 – QUEM PULA MAIS ALTO NO ANO NOVO?
 - 01/01 12h – ep11-plantar-arvore.mp4 – VAMOS PLANTAR UMA ÁRVORE!
 - 01/01 18h – short11-bolhas.mp4 – BOLHAS DE SABÃO!
 - 02/01 12h – ep12-cade-biscoito.mp4 – CADÊ O BISCOITO?
 - 02/01 18h – short12-osso.mp4 – ONDE ESTÁ O OSSO?
+
+## Esperando aprovação do dono
+(nenhum)
