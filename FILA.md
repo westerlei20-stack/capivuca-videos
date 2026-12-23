@@ -12,14 +12,14 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | 24/12 | 17h | Short Arco-íris | programado |
 | 25/12 | 12h | Short Uma, duas, três estrelas | programado |
 
-## Regra do dono (23/12/2026): todo vídeo novo leva a faixa "Não esqueça de deixar seu joinha e seguir nosso canal!" no alto da tela o tempo todo (projeto/faixa.py; LEIA.md) e essa frase com 👍 na 1ª linha da descrição. Os 13, 14 e 15 já estão com a faixa.
+## Regra do dono (23/12/2026): todo vídeo LONGO novo (Shorts não) leva a faixa "Não esqueça de deixar seu joinha e seguir nosso canal!" no alto da tela o tempo todo (projeto/faixa.py; LEIA.md) e essa frase com 👍 na 1ª linha da descrição. O 13 já está com a faixa; os Shorts 14 e 15 ficam sem.
 
 ## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes)
 | Data | Hora | Arquivo | Título | Descrição (Shorts: + linha da música completa) |
 |---|---|---|---|---|
 | 25/12 | 17h | 13-hora-do-banho.mp4 (miniatura mini/banho.jpg) | Música do Banho 🛁 Hora do Banho com o Nino | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) Tchibum! O Nino entra na banheira, a Pipa traz o patinho e todo mundo fica cheiroso. Música infantil para a hora do banho, com letra na tela. Para crianças de 2 a 5 anos. Inscreva-se na Capivuca... Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #HoraDoBanho #Capivuca |
-| 26/12 | 12h | 14-short-hora-do-banho.mp4 | Hora do banho! 🛁 Tchibum, tchibum! #Shorts | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) Água quentinha, bolhas de sabão! A Música do Banho completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #HoraDoBanho #Capivuca |
-| 26/12 | 17h | 15-short-patinho.mp4 | O patinho faz quá, quá! 🦆 #Shorts | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) Lava a orelha, lava o pé... e o patinho faz quá, quá, quá! A Música do Banho completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #HoraDoBanho #Capivuca |
+| 26/12 | 12h | 14-short-hora-do-banho.mp4 | Hora do banho! 🛁 Tchibum, tchibum! #Shorts | Capivuca | Água quentinha, bolhas de sabão! A Música do Banho completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #HoraDoBanho #Capivuca |
+| 26/12 | 17h | 15-short-patinho.mp4 | O patinho faz quá, quá! 🦆 #Shorts | Capivuca | Lava a orelha, lava o pé... e o patinho faz quá, quá, quá! A Música do Banho completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #HoraDoBanho #Capivuca |
 
 ## Próximo horário livre: 27/12 às 12h
 
