@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Leg,Poppins ExtraBold,90,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,8,3,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.08,0:00:03.98,Leg,,0,0,0,,{\fad(80,80)}Hoje eu faço o\Nmelhor bolo do\Nmundo!
+Dialogue: 0,0:00:08.42,0:00:10.46,Leg,,0,0,0,,{\fad(80,80)}Olha só isso!
+Dialogue: 0,0:00:13.74,0:00:15.72,Leg,,0,0,0,,{\fad(80,80)}Que engraçado!
+Dialogue: 0,0:00:19.48,0:00:21.72,Leg,,0,0,0,,{\fad(80,80)}Desliga, desliga!
+Dialogue: 0,0:00:26.04,0:00:27.93,Leg,,0,0,0,,{\fad(80,80)}Isso é normal!
+Dialogue: 0,0:00:27.88,0:00:30.02,Leg,,0,0,0,,{\fad(80,80)}Ele tá crescendo!
+Dialogue: 0,0:00:35.70,0:00:37.94,Leg,,0,0,0,,{\fad(80,80)}Alguém pediu\Najuda?
+Dialogue: 0,0:00:43.22,0:00:45.60,Leg,,0,0,0,,{\fad(80,80)}Ficou feio, mas tá\Numa delícia!
