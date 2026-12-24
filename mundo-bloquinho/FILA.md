@@ -1,5 +1,8 @@
 # Fila – Mundo Bloquinho (@mundobloquinhokids, UCH8GXMjjaMDoqTiKj8TPteQ)
-Horário: episódio 12h e Short 18h (Brasília). Conteúdo para crianças: sim.
+Horário (pedido do dono 24/12: 1 longo + no mínimo 3 Shorts por dia), Brasília:
+- 12h episódio (longo) | 15h Short "AMANHÃ" (shortt = 16 s do episódio do dia seguinte) | 18h Short original | 20h Short vertical do episódio do dia (shortv)
+- 1 vez por semana o longo do dia pode ser uma COLETÂNEA (5-6 episódios juntos).
+Conteúdo para crianças: sim.
 ATENÇÃO: mais de uma sessão pode enviar ao mesmo tempo — confira a lista do Studio logo antes de CADA envio.
 ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita os envios por dia. Quando aparecer "O limite diário de envios foi alcançado", pare e continue no dia seguinte. NÃO envie de novo o que já está na lista do Studio.
 
@@ -51,6 +54,22 @@ Arquivos shortv-N-*.mp4 (episódio inteiro em pé, com título e "Historinha com
 - 01/01 20h – shortv-11-plantar-arvore.mp4
 - 02/01 20h – shortv-12-cade-biscoito.mp4
 LIMITE: sem verificação de telefone o YouTube aceitou só 4 envios por dia (24/12). Enviar sempre na ordem de data.
+
+## Shorts "AMANHÃ, 12H" (shortt-*.mp4, 16 s do começo do episódio do dia seguinte). Título: "<NOME DO EPISÓDIO> 🎬 Amanhã às 12h! #shorts". Descrição: "Amanhã tem historinha nova no Mundo Bloquinho! <frase do episódio>" + #shorts #historinha #mundobloquinho + as 2 linhas finais. Programar às 15h:
+- 26/12 15h – shortt-6-piquenique-arco-iris.mp4 (PIQUENIQUE COM CHUVA E ARCO-ÍRIS)
+- 27/12 15h – shortt-7-truques-biscoito.mp4 (OS TRUQUES DO BISCOITO)
+- 28/12 15h – shortt-8-show-talentos.mp4 (SHOW DE TALENTOS NA PRAÇA)
+- 29/12 15h – shortt-9-festa-ano-novo.mp4 (FESTA DE ANO NOVO)
+- 30/12 15h – shortt-10-relogio-parou.mp4 (O RELÓGIO DA PRAÇA PAROU!)
+- 31/12 15h – shortt-11-plantar-arvore.mp4 (VAMOS PLANTAR UMA ÁRVORE!)
+- 01/01 15h – shortt-12-cade-biscoito.mp4 (CADÊ O BISCOITO?)
+- 02/01 15h – shortt-coletanea1-6-historinhas.mp4 (6 HISTORINHAS SEGUIDAS) – título: "6 HISTORINHAS SEGUIDAS 🧱 Amanhã às 12h! #shorts"
+
+## Longos extras (pedido do dono 24/12)
+- 03/01 12h – coletanea1-6-historinhas.mp4 – título: "6 HISTORINHAS DO MUNDO BLOQUINHO 🎄🍦🏎️ Coletânea de 5 minutos | Historinha 3D" – descrição: "Seis historinhas seguidas com Tuca, Lili, o Prefeito Bigode e o Biscoito! 🧱\n0:00 Abertura\n0:03 O Mistério do Sorvete Sumido\n0:58 A Árvore de Natal da Praça\n1:50 O Presente de Natal Gigante\n2:36 A Grande Corrida de Carrinhos\n3:21 Piquenique com Chuva e Arco-íris\n4:07 Os Truques do Biscoito" + hashtags + 2 linhas finais.
+
+## Banner e foto do canal
+- Trocados em 24/12 (Tuca, Lili, Prefeito e Biscoito). Arquivos em mundo-bloquinho/marca/ (marca.py gera de novo).
 
 ## Esperando aprovação do dono
 (nenhum)
