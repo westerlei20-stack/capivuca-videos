@@ -14,7 +14,7 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 
 ## Regra do dono (23/12/2026): sem frase escrita na tela. Todo vídeo novo (longo e Shorts) termina com 5 s em que o Nino diz "Não esqueça de curtir nosso vídeo" e a Pipa "e de seguir nosso canal!" (projeto/outro). A descrição do vídeo longo começa com "👍 Não esqueça de deixar seu joinha e seguir nosso canal!". 13, 14 e 15 já têm o final. Versões novas dos Shorts já enviados: 2-arco-iris-v2, 11-short-hora-de-dormir-v2, 12-short-estrelas-v2 (1-cade-o-amarelo-v2 não deu tempo). O dono CONFIRMOU a troca em 23/12: as versões antigas (bcVLMnI2GFs, qQdxgBEgwU0, QzC1cJm9ntw) foram postas como PRIVADAS e não saem; NÃO publique de novo os antigos. As -v2 estão abaixo em "Prontos".
 
-## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 25/12 → 12-v2 (URGENTE, sai 25/12 12h), 14 e 15; 26/12 → 16, 17 e 18. O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
+## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 25/12 → 12-v2 (URGENTE, sai 25/12 12h), 14 e 15; 26/12 → 16, 17 e 18; 27/12 → 19 (coletânea). O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
 | Data | Hora | Arquivo | Título | Descrição (Shorts: + linha da música completa) |
 |---|---|---|---|---|
 | 25/12 | 12h | 12-short-estrelas-v2.mp4 | Uma, duas, três estrelas! ⭐ Conte comigo #Shorts \| Capivuca | Na janela a lua brilha... conte as estrelas com o Nino e a Pipa! ⭐ A Música para Dormir completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #HoraDeDormir #Capivuca |
@@ -25,10 +25,13 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | 27/12 | 17h | 17-short-os-numeros.mp4 | Um, dois, três, quatro, cinco! 🖐️ #Shorts | Capivuca | Conte nos dedinhos com o Nino e a Pipa! 🖐️ A Música dos Números completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #Números #Capivuca |
 | 28/12 | 12h | 18-short-passarinhos.mp4 | Cinco passarinhos, piu, piu! 🐦 Vamos contar? #Shorts | Capivuca | Quatro peixinhos, cinco passarinhos... conte junto! 🐦 A Música dos Números completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #Números #Capivuca |
 
-## Próximo horário livre: 28/12 às 17h
+| 28/12 | 17h | 19-coletanea-1.mp4 (miniatura mini/coletanea1.jpg) | 10 Minutos de Músicas Infantis 🎵 Números, Banho, Lavar as Mãos, Trenzinho e Dormir | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) 10 minutos de músicas com o Nino e a Pipa: Vamos Contar (0:00), Hora do Banho (1:50), Lava a Mãozinha (3:29), Trenzinho da Mata (5:33) e Hora de Dormir (7:55). Para crianças de 2 a 5 anos. Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa! Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #Coletânea #Capivuca |
+## Próximo horário livre: 29/12 às 12h
 
-## Produção das 10 músicas novas (pedido de 23/12/2026)
-Cada música = 1 vídeo longo + 2 Shorts. Feitas: 2 de 10 (Hora do Banho em projeto/v6; Os Números em projeto/v7, feita 24/12, BPM 100).
+## Produção das 10 músicas novas (pedido de 23/12/2026; regra nova do dono em 24/12)
+REGRA NOVA (dono aprovou em 24/12/2026, depois da pesquisa dos canais que mais crescem): cada música nova = 1 vídeo longo + 4 a 5 Shorts (ex.: um "Imite o..." por bicho, contagem, refrão). Continua 2 posts por dia (12h e 17h), quase tudo Shorts; vídeos longos só 1 a 2 por semana. Uma vez por semana, uma COLETÂNEA longa (10 a 15 min) juntando vídeos longos já feitos, sem repetir o final falado no meio (cortar os 5 s finais de cada um) e com o final "curtir e seguir" só no fim; arquivo abaixo de 95 MB (-tune animation -b:v 1050k). Primeira coletânea: 19-coletanea-1.mp4 (28/12 17h). Próxima coletânea: por volta de 04/01.
+(Números e Banho já ficaram com 2 Shorts cada.)
+Antes: Feitas: 2 de 10 (Hora do Banho em projeto/v6; Os Números em projeto/v7, feita 24/12, BPM 100).
 Temas, na ordem (reordenado em 24/12 pelo pedido do dono de seguir o que mais deu views): 1 Hora do Banho (feita), 2 Os Números (feita), 3 Fazendinha (sons dos animais), 4 Bom Dia (rotina da manhã), 5 Vamos Guardar os Brinquedos, 6 Cabeça e Corpo, 7 As Formas, 8 Chuva e Arco-íris do Tempo, 9 Frutinhas, 10 Parabéns pro Nino.
 
 ## Linha do canal (análise de 24/12/2026, pedido do dono: seguir o que mais rende)
