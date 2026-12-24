@@ -29,7 +29,12 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 
 ## Produção das 10 músicas novas (pedido de 23/12/2026)
 Cada música = 1 vídeo longo + 2 Shorts. Feitas: 2 de 10 (Hora do Banho em projeto/v6; Os Números em projeto/v7, feita 24/12, BPM 100).
-Temas sugeridos, na ordem: 1 Hora do Banho, 2 Os Números (1 a 5), 3 Fazendinha (sons dos animais), 4 Cabeça e Corpo, 5 As Formas, 6 Bom Dia (rotina da manhã), 7 Vamos Guardar os Brinquedos, 8 Chuva e Arco-íris do Tempo, 9 Frutinhas, 10 Parabéns pro Nino (aniversário).
+Temas, na ordem (reordenado em 24/12 pelo pedido do dono de seguir o que mais deu views): 1 Hora do Banho (feita), 2 Os Números (feita), 3 Fazendinha (sons dos animais), 4 Bom Dia (rotina da manhã), 5 Vamos Guardar os Brinquedos, 6 Cabeça e Corpo, 7 As Formas, 8 Chuva e Arco-íris do Tempo, 9 Frutinhas, 10 Parabéns pro Nino.
+
+## Linha do canal (análise de 24/12/2026, pedido do dono: seguir o que mais rende)
+- Shorts campeões: "Imite o bicho" (Onça 1.217 views, Macaco 356, Sapo 264). Os outros Shorts ficaram entre 0 e 49. Fórmula: bicho + som + "agora é a sua vez", título "Imite o X! 🐮 Som, som! #Shorts | Capivuca".
+- Vídeo longo campeão: rotina do dia (Música para Dormir: 211 views em 1,5 dia, o mais rápido; Lavar as Mãos 285 em 5 dias). Seguir com músicas de rotina.
+- Por isso: Fazendinha vem agora, com Shorts "Imite a vaca / o porco / a galinha..." (um por bicho). Depois, rotina (Bom Dia, Guardar os Brinquedos). Toda música nova que tiver bichos ganha Shorts "Imite o..."
 
 ## Monetização (pedido do dono em 23/12/2026: receber os pagamentos do YouTube)
 Meta para anúncios (canal para crianças): 1.000 inscritos + 4.000 horas de vídeo longo em 12 meses, ou 10 milhões de views de Shorts em 90 dias. Confira na Ajuda do YouTube, os números mudam.
