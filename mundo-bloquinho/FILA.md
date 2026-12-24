@@ -1,5 +1,6 @@
 # Fila – Mundo Bloquinho (@mundobloquinhokids, UCH8GXMjjaMDoqTiKj8TPteQ)
 Horário: episódio 12h e Short 18h (Brasília). Conteúdo para crianças: sim.
+ATENÇÃO: mais de uma sessão pode enviar ao mesmo tempo — confira a lista do Studio logo antes de CADA envio.
 ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita os envios por dia. Quando aparecer "O limite diário de envios foi alcançado", pare e continue no dia seguinte. NÃO envie de novo o que já está na lista do Studio.
 
 ## No ar
@@ -17,14 +18,15 @@ ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita o
 - 25/12/2026 09h – Short: O MISTÉRIO DO SORVETE SUMIDO (versão vertical) (P3hHB4M9nH0)
 - 25/12/2026 14h – Short: A ÁRVORE DE NATAL DA PRAÇA (versão vertical)
 - 25/12/2026 20h – Short: O PRESENTE DE NATAL GIGANTE (versão vertical)
-- 26/12/2026 12h – A GRANDE CORRIDA DE CARRINHOS (P3PPYt079nQ)
+- 26/12/2026 12h – A GRANDE CORRIDA DE CARRINHOS (OFdSpD4-1uE)
+- Cópia repetida (enviada por 2 sessões ao mesmo tempo em 24/12) deixada como PRIVADO: P3PPYt079nQ (Corrida)
+- 26/12/2026 18h – O BISCOITO PEGOU A CARTOLA DO PREFEITO! (H7d-wsdAogU)
+- 27/12/2026 12h – PIQUENIQUE COM CHUVA E ARCO-ÍRIS (MiZJVNoubDU)
+- 27/12/2026 18h – QUEM É O MAIS ALTO? (8lXrsqGrDRs)
+- 28/12/2026 12h – OS TRUQUES DO BISCOITO (Lz6wf23g7SE)
+- 28/12/2026 18h – PULA NA POÇA! (wfTaZD4J80Q)
 
 ## Aprovados aguardando envio (aprovado pelo dono em 23/12/2026 às 03h08 — programar no Studio; títulos e descrições em textos-ate-dia30.md)
-- 26/12 18h – short5-biscoito-cartola.mp4 – O BISCOITO PEGOU A CARTOLA DO PREFEITO!
-- 27/12 12h – ep6-piquenique-arco-iris.mp4 – PIQUENIQUE COM CHUVA E ARCO-ÍRIS
-- 27/12 18h – short6-mais-alto.mp4 – QUEM É O MAIS ALTO?
-- 28/12 12h – ep7-truques-biscoito.mp4 – OS TRUQUES DO BISCOITO
-- 28/12 18h – short7-pula-poca.mp4 – PULA NA POÇA!
 - 29/12 12h – ep8-show-talentos.mp4 – SHOW DE TALENTOS NA PRAÇA
 - 29/12 18h – short8-estatua.mp4 – BRINCADEIRA DE ESTÁTUA!
 - 30/12 12h – ep9-festa-ano-novo.mp4 – FESTA DE ANO NOVO NA CIDADE BLOQUINHO
