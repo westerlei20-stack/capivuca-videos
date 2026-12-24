@@ -14,9 +14,12 @@ ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita o
 - Cópias repetidas deixadas como PRIVADO (não publicar, o dono decide se apaga): SKwbU6j9QjA (Árvore), JxS81VAGo1U (Presente)
 - 24/12/2026 18h – ESCONDE-ESCONDE na Cidade Bloquinho! (youtube.com/shorts/YRLSlEZnMHA)
 - 25/12/2026 18h – CADÊ A CARTOLA DO PREFEITO?
+- 25/12/2026 09h – Short: O MISTÉRIO DO SORVETE SUMIDO (versão vertical) (P3hHB4M9nH0)
+- 25/12/2026 14h – Short: A ÁRVORE DE NATAL DA PRAÇA (versão vertical)
+- 25/12/2026 20h – Short: O PRESENTE DE NATAL GIGANTE (versão vertical)
+- 26/12/2026 12h – A GRANDE CORRIDA DE CARRINHOS (P3PPYt079nQ)
 
 ## Aprovados aguardando envio (aprovado pelo dono em 23/12/2026 às 03h08 — programar no Studio; títulos e descrições em textos-ate-dia30.md)
-- 26/12 12h – ep5-corrida-carrinhos.mp4 – A GRANDE CORRIDA DE CARRINHOS
 - 26/12 18h – short5-biscoito-cartola.mp4 – O BISCOITO PEGOU A CARTOLA DO PREFEITO!
 - 27/12 12h – ep6-piquenique-arco-iris.mp4 – PIQUENIQUE COM CHUVA E ARCO-ÍRIS
 - 27/12 18h – short6-mais-alto.mp4 – QUEM É O MAIS ALTO?
@@ -34,6 +37,18 @@ ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita o
 - 01/01 18h – short11-bolhas.mp4 – BOLHAS DE SABÃO!
 - 02/01 12h – ep12-cade-biscoito.mp4 – CADÊ O BISCOITO?
 - 02/01 18h – short12-osso.mp4 – ONDE ESTÁ O OSSO?
+
+## Shorts verticais dos episódios (pedido do dono em 24/12: "crie os shorts de cada vídeo e poste uns 4 por dia")
+Arquivos shortv-N-*.mp4 (episódio inteiro em pé, com título e "Historinha completa no canal!"). Título: "<NOME DO EPISÓDIO> <emoji> Historinha completa #shorts". Descrição: frase do episódio + #shorts #historinha #mundobloquinho + as 2 linhas finais. Programar às 20h no dia do episódio:
+- 26/12 20h – shortv-5-corrida-carrinhos.mp4
+- 27/12 20h – shortv-6-piquenique-arco-iris.mp4
+- 28/12 20h – shortv-7-truques-biscoito.mp4
+- 29/12 20h – shortv-8-show-talentos.mp4
+- 30/12 20h – shortv-9-festa-ano-novo.mp4
+- 31/12 20h – shortv-10-relogio-parou.mp4
+- 01/01 20h – shortv-11-plantar-arvore.mp4
+- 02/01 20h – shortv-12-cade-biscoito.mp4
+LIMITE: sem verificação de telefone o YouTube aceitou só 4 envios por dia (24/12). Enviar sempre na ordem de data.
 
 ## Esperando aprovação do dono
 (nenhum)
