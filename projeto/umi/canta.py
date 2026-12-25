@@ -3,7 +3,7 @@ sys.path.insert(0,os.getcwd())
 from song import *
 from kk import B as ESP
 OU='/home/claude/umi/cli/OpenUtau.Cli';SG='/home/claude/umi/cli/Singers/Chiaki'
-FIX={'abre a':'abɾa','entre os':'eɪŋtɾus','roar':'xoaɾ','croá':'kɾoa','piuí':'piui','tchu':'ʧu','u':'u','só':'sɔ','e':'i','a':'a','o':'u','em':'eɪŋ','com':'koŋ','com a':'koŋ a','é':'ɛ','mais':'maɪs','mas':'mas','o arco':'u arku'}
+FIX={'óinc':'oɪŋk','mu':'mu','có':'kɔ','mé':'mɛ','ela':'ɛla','ele':'eli','cisca o':'siskaw','a ovelhinha':'ovɛljiɲa','abre a':'abɾa','entre os':'eɪŋtɾus','roar':'xoaɾ','croá':'kɾoa','piuí':'piui','tchu':'ʧu','u':'u','só':'sɔ','e':'i','a':'a','o':'u','em':'eɪŋ','com':'koŋ','com a':'koŋ a','é':'ɛ','mais':'maɪs','mas':'mas','o arco':'u arku'}
 VF=os.environ.get('VF','en y').split();VM=os.environ.get('VM','en').split()
 MAP=[('Ẽ',VM),('ɐ̃ʊ̃',['an','w']),('eɪŋ',VF),('ɐ̃ŋ',['an']),('ɐ̃',['an']),('u\u0303ŋ',['un']),('oŋ',['on']),('iŋ',['in']),('u\u0303',['un']),('ũ',['un']),('aɪ',['a','y']),('eɪ',['e','y']),('oɪ',['o','y']),('eʊ',['e','w']),('ɛʊ',['eh','w']),('aʊ',['a','w']),('iʊ',['i','w']),('ow',['o','w']),('uw',['u','w']),('lj',['lh']),('ɾə',['r']),('ʧ',['ch']),('ʤ',['dj']),
 ('ʃ',['sh']),('ʒ',['j']),('ɲ',['nh']),('ɾ',['r']),('x',['h']),('ɡ',['g']),('ɔ',['oh']),('ɛ',['eh']),('æ',['a']),('ʊ',['u']),('y',['i']),('ŋ',[]),('j',['i'])]

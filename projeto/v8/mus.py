@@ -1,0 +1,85 @@
+import numpy as np,soundfile as sf,subprocess
+from scipy.signal import butter,sosfilt,lfilter,resample_poly,fftconvolve
+from song import *
+SR=48000;N=int(TOTAL*SR)+SR
+rng=np.random.default_rng(5)
+def hz(m):return 440*2**((m-69)/12)
+bus={k:np.zeros((N,2)) for k in("uke","bass","box","pad","fx","drum")}
+def put(b,t,y,pan=0,g=1):
+    p=int(t*SR)
+    if p<0: y=y[-p:];p=0
+    y=y[:N-p];bus[b][p:p+len(y),0]+=y*g*np.cos((pan+1)*np.pi/4);bus[b][p:p+len(y),1]+=y*g*np.sin((pan+1)*np.pi/4)
+C1={}
+def pluck(m,d=1.4):
+    if m in C1:return C1[m]
+    f=hz(m);P=SR/f;n=int(P);x=np.zeros(int(d*SR));e=rng.uniform(-1,1,n);e=np.convolve(e,np.ones(9)/9,'same');x[:n]=e-e.mean()
+    fr=P-.5-int(P-.5);L_=int(P-.5);a=np.zeros(L_+3);a[0]=1;g=.992
+    a[L_]-=g*.5*(1-fr);a[L_+1]-=g*.5;a[L_+2]-=g*.5*fr
+    y=lfilter([1],a,x);y=y/np.abs(y).max()*np.exp(-np.arange(len(y))/SR*2.2);y[-500:]*=np.linspace(1,0,500);C1[m]=y;return y
+def box(m,d=1.6):
+    t=np.arange(int(d*SR))/SR;f=hz(m)
+    return (np.sin(2*np.pi*f*t)*np.exp(-t*3)+.25*np.sin(2*np.pi*f*4.2*t)*np.exp(-t*12)+.08*np.sin(2*np.pi*f*7.1*t)*np.exp(-t*25))*.5
+def bass(m,d):
+    t=np.arange(int(d*SR))/SR;f=hz(m);y=np.sin(2*np.pi*f*t)+.2*np.sin(4*np.pi*f*t)
+    return y*np.minimum(1,t/.02)*np.exp(-t*1.2)*np.minimum(1,(d-t)/.05)
+def pad(ms,d):
+    t=np.arange(int(d*SR))/SR;y=sum(np.sin(2*np.pi*hz(m)*t*(1+k*.0015))+.3*np.sin(4*np.pi*hz(m)*t) for k,m in enumerate(ms))
+    e=np.minimum(1,t/.6)*np.minimum(1,(d-t)/.6);return y*e/len(ms)
+def kick():
+    tt=np.arange(int(.25*SR))/SR;return np.sin(2*np.pi*(50+90*np.exp(-tt*30))*tt)*np.exp(-tt*14)
+def clap():
+    tt=np.arange(int(.2*SR))/SR;x=rng.normal(size=len(tt));x=sosfilt(butter(2,[900,4000],'band',fs=SR,output='sos'),x);return x*np.exp(-tt*22)*1.5
+def shk():
+    tt=np.arange(int(.08*SR))/SR;x=rng.normal(size=len(tt));x=sosfilt(butter(2,5000,'high',fs=SR,output='sos'),x);return x*np.exp(-tt*50)
+CH={"C":[60,64,67,72],"F":[60,65,69,72],"G":[59,62,67,71],"Am":[60,64,69,72],"Dm":[62,65,69,74]}
+RT={"C":36,"F":41,"G":43,"Am":45,"Dm":38}
+bars=[]
+for n,b,l in SECT:
+    c=" ".join(L[n][2]).split() if n in L else {"intro":"C G","fim":"F G C C"}[n].split()
+    bars+=[(n,x) for x in c]
+assert len(bars)==NB
+for i,(n,c) in enumerate(bars):
+    t=i*BAR;last=i>=NB-2
+    put("pad",t,pad(CH[c][:3],BAR+.6),0,.16 if not last else .2)
+    if last:
+        if i==NB-1:
+            for k,m in enumerate(CH["C"]):put("uke",t+k*.06,pluck(m,2.5),-.25,.4)
+        put("bass",t,bass(RT[c],BAR),0,.45);continue
+    ms=CH[c]
+    for e,k in enumerate((0,2,1,3,0,2,1,3)):put("uke",t+e*E8+rng.normal()*.003,pluck(ms[k],.8),-.3,.24 if e%2 else .34)
+    if n!='intro':
+        for q in range(4):
+            put("drum",t+q*B,kick() if q%2==0 else clap(),0,.55 if q%2==0 else .3)
+            put("drum",t+q*B+E8,shk(),.3,.12)
+    put("bass",t,bass(RT[c],BAR*.95),0,.45)
+for n,i,t0,g in lines():
+    if n[0]=='r':
+        for tx,sy in g:
+            for s,t,d,m in sy:put("box",t,box(m+12),.35,.16)
+# caixinha de musica na intro e no fim
+for k,m in enumerate((72,76,79,84,79,76,79,84)):put("box",k*E8*2,box(m),.3,.35)
+for k,m in enumerate((84,79,76,72,67,72)):put("box",58*BAR+k*E8*2,box(m,2.2),.3,.3)
+# brilhinhos de estrela
+for s0 in range(2,58,4):
+    for k in range(3):put("fx",s0*BAR+3*B+k*.12,box(96+k*3,.8),rng.uniform(-.7,.7),.06)
+def up(f):
+    x,r=sf.read(f);x=x if x.ndim==1 else x.mean(1);x=resample_poly(x,480,r//100);return np.pad(x,(0,max(0,N-len(x))))[:N]
+def hp(x,f=130):return sosfilt(butter(2,f,'high',fs=SR,output='sos'),x)
+le,co,fa=hp(up("solo.wav")),hp(up("harm.wav")),hp(up("fala2.wav"))
+def comp(x,th=.12,r=.4):
+    e=np.sqrt(sosfilt(butter(1,12,'low',fs=SR,output='sos'),x**2).clip(1e-9));return x*np.where(e>th,(e/th)**(-r),1)
+nrm=lambda x:x/np.sqrt(np.mean(x[np.abs(x)>.01]**2))*.1
+le=comp(nrm(le));co=comp(nrm(co))
+voc=np.stack([le,le],1)*1.85
+dl=int(.017*SR);voc[:,0]+=co*.3;voc[dl:,1]+=co[:-dl]*.3
+voc+=np.stack([fa,fa],1)*.9
+ir=rng.normal(size=(int(1.4*SR),2))*np.exp(-np.arange(int(1.4*SR))/SR*4.5)[:,None];ir=sosfilt(butter(2,[300,6000],'band',fs=SR,output='sos'),ir,axis=0);ir/=np.sqrt((ir**2).sum(0))
+send=voc*.28+bus["box"]*.35+bus["uke"]*.15+bus["fx"]*.5
+rev=np.stack([fftconvolve(send[:,c],ir[:,c])[:N] for c in(0,1)],1)
+env=np.sqrt(sosfilt(butter(1,5,'low',fs=SR,output='sos'),voc.mean(1)**2).clip(0));duck=1-.2*np.clip(env/.12,0,1)
+inst=sum(bus.values())*.62*duck[:,None]
+mix=inst+voc+rev;mix=np.tanh(mix*1.05)
+mix=mix[:int(TOTAL*SR)];f=int(1.2*SR);mix[-f:]*=np.linspace(1,0,f)[:,None]
+sf.write("mix0.wav",mix/np.abs(mix).max()*.9,SR)
+print("voz/inst dB",20*np.log10(np.sqrt((voc**2).mean())/np.sqrt((inst**2).mean())))
+subprocess.run("ffmpeg -v error -y -i mix0.wav -af loudnorm=I=-15:TP=-1.5:LRA=9 -ar 48000 mix.wav",shell=True,check=True)
