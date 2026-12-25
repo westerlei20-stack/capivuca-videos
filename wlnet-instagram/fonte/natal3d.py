@@ -144,4 +144,11 @@ from PIL import Image, ImageFilter, ImageChops
 im = Image.open(out).convert('RGB'); k = im.width / 1080
 claro = im.point(lambda v: max(0, int((v - 165) * 2.8)))
 for r, f in ((8, .55), (28, .5), (80, .35)): im = ImageChops.screen(im, claro.filter(ImageFilter.GaussianBlur(r * k)).point(lambda v, f=f: int(v * f)))
+
+# apaga as luzes do fundo que ficariam atrás de "Ano Novo" (interpola entre as bordas da caixa)
+def apaga(im, x0, y0, x1, y1):
+    import numpy as np
+    a = np.asarray(im).astype(float); e, d = (a[y0:y1, x - 3:x + 3].mean(1)[:, None] for x in (x0, x1)); t = np.linspace(0, 1, x1 - x0)[None, :, None]
+    a[y0:y1, x0:x1] = e * (1 - t) + d * t + np.random.default_rng(1).normal(0, .8, (y1 - y0, x1 - x0, 1)); return Image.fromarray(a.clip(0, 255).astype('uint8'))
+if esc == 100: im = apaga(im, 740, 385, 960, 552)
 im.save(out)
