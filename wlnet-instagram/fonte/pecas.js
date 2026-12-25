@@ -30,7 +30,22 @@ const planta = (x, y, r, cor = '#00a9bd') => `<svg viewBox="0 0 900 560" style="
 <g transform="translate(${x} ${y})"><rect x="-46" y="-6" width="92" height="38" rx="10" fill="#04242e"/><path d="M-28-6v-44M28-6v-44" stroke="#04242e" stroke-width="9" stroke-linecap="round"/><circle cx="-20" cy="13" r="6" fill="#37d3df"/><circle cx="2" cy="13" r="6" fill="#ffcd22"/></g></svg>`;
 const sup = 'linear-gradient(#04242ef5,#04242ec9 34%,#04242e00 62%,#04242e00 80%,#04242ed9)';
 const app = (i, t) => `<i style="display:block;width:${t}px;height:${t}px;border-radius:${t * .23}px;background:url(${img('apps.webp')}) ${-(i % 6) * t}px ${-Math.floor(i / 6) * t}px/${t * 6}px ${t * 5}px"></i>`;
+// árvore de Natal: um único fio de fibra em espiral, com luzes
+const arvore = (() => {
+ const N = 900, voltas = 6, pt = i => { const t = i / N, a = t * voltas * 2 * Math.PI, r = 26 + t * 330; return [540 + r * Math.sin(a), 90 + t * 520 + r * .17 * Math.cos(a), Math.cos(a)]; };
+ let frente = '', fundo = '', luz = '', antes = null;
+ for (let i = 0; i <= N; i++) { const [x, y, z] = pt(i), f = z >= 0, c = `${x.toFixed(1)} ${y.toFixed(1)}`; if (f !== antes) { frente += f ? `M${c}` : `L${c}`; fundo += f ? `L${c}` : `M${c}`; antes = f; } else if (f) frente += `L${c}`; else fundo += `L${c}`; }
+ fundo = fundo.replace(/^L/, 'M'); frente = frente.replace(/^L/, 'M');
+ const cor = ['#ffcd22', '#ffffff', '#ff5a4d', '#37d3df']; let k = 0, dist = 60, ant = pt(0);
+ for (let i = 1; i <= N; i++) { const q = pt(i); dist += Math.hypot(q[0] - ant[0], q[1] - ant[1]); ant = q; if (q[2] > .12 && dist > 118) { dist = 0; const c = cor[k++ % 4]; luz += `<circle cx="${q[0]}" cy="${q[1]}" r="34" fill="${c}" opacity=".28" filter="url(#b)"/><circle cx="${q[0]}" cy="${q[1]}" r="15" fill="${c}"/>`; } }
+ const [fx, fy] = pt(N);
+ const estrela = Array.from({ length: 10 }, (_, i) => { const r = i % 2 ? 26 : 60, a = -Math.PI / 2 + i * Math.PI / 5; return `${540 + r * Math.cos(a)},${62 + r * Math.sin(a)}`; }).join(' ');
+ const cauda = `M${fx} ${fy}C${fx + 190} ${fy} 800 ${fy - 14} 1100 ${fy - 58}`;
+ return `<svg class="bg" style="top:462px;height:760px;overflow:visible" viewBox="0 0 1080 760"><defs><filter id="b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><radialGradient id="g"><stop stop-color="#0b6c80" stop-opacity=".75"/><stop offset="1" stop-color="#0b6c80" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="540" cy="400" rx="540" ry="400" fill="url(#g)"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${fundo}" stroke="#1b7f90" stroke-width="7" opacity=".7"/><path d="${frente}${cauda}" stroke="#37d3df" stroke-width="26" opacity=".55" filter="url(#b)"/><path d="${frente}${cauda}" stroke="#c9f6fa" stroke-width="10"/></g>${luz}<circle cx="540" cy="62" r="80" fill="#ffcd22" opacity=".45" filter="url(#b)"/><polygon points="${estrela}" fill="#ffcd22" stroke="#ffcd22" stroke-width="8" stroke-linejoin="round"/></svg>`;
+})();
 const pecas = {
+ '15-natal': p('es', `${arvore}<h1>Feliz Natal, Aparecida!</h1><p class="s">Que a sua casa esteja cheia de abraços.</p><div class="f">${logo}${at}</div>`),
  '01-apresentacao': p('es" style="background:#024a5c', `<img class="bg" style="top:200px;object-position:50% 0" src="${img('hero-m.webp')}"><div class="bg" style="background:linear-gradient(#024a5c 15%,#024a5c00 34%,#04242e00 78%,#04242ee6)"></div><h1>A fibra que liga Aparecida de Goiânia</h1><p class="s">Casas, empresas e condomínios.</p><div class="f">${logo}${zap}</div>`),
  '02-planos': p('es', `<h1>Escolha a sua velocidade</h1><div style="margin-top:60px">${planos.map(([m, v]) => `<div class="l"><span><b>${m}</b><i>mega</i></span><span class="v">R$ ${v}<small> /mês</small></span></div>`).join('')}</div><p class="s" style="margin-top:14px">Instalação grátis onde há cobertura. Wi-Fi incluso.</p><div class="f">${logo}${zap}</div>`),
  '04-ano-novo': foto('casa.webp', sup, `<h1>Feliz 2027, Aparecida!</h1><p class="s">Obrigado por deixar a WLNET fazer parte da sua casa e do seu trabalho.</p><div class="f">${logo}${at}</div>`, '50% 60%'),
