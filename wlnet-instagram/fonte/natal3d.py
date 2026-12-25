@@ -64,11 +64,13 @@ bpy.ops.mesh.primitive_cylinder_add(radius=.24, depth=1.2, location=(0, 0, .55))
 
 # bolas
 bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24); esf = bpy.context.object; bpy.ops.object.shade_smooth(); bola = esf.data; bpy.data.objects.remove(esf)
-bolas = [bola.copy() for _ in range(3)]
-for b, m in zip(bolas, (ouro, ciano, perola)): b.materials.append(m)
+# cores vivas: dourado, vermelho, azul-claro e branco
+vivas = [mat('b_ouro', (1, .5, .02), .55, .17, .22, 1), mat('b_verm', (.85, .008, .012), .25, .16, .22, 1), mat('b_azul', (.01, .55, .85), .2, .16, .3, 1), mat('b_bran', (.92, .94, .96), .1, .18, .1, 1)]
+bolas = [bola.copy() for _ in vivas]
+for b, m in zip(bolas, vivas): b.materials.append(m)
 for i in range(118):
-    t = 1 - math.sqrt(1 - (i + .5) / 118 * .93); a = i * OURO + .5; r = raio(t) + .02; g = R(.13, .23) * (1 - .5 * t)
-    obj('bola', bolas[(0, 1, 0, 2, 1)[i % 5]], loc=(r * math.cos(a), r * math.sin(a), Z0 + t * H - .1), s=g)
+    t = 1 - math.sqrt(1 - (i + .5) / 118 * .93); a = i * OURO + .5; r = raio(t) + .07; g = R(.17, .25) * (1 - .5 * t)
+    obj('bola', bolas[(1, 0, 2, 1, 0, 3, 1)[i % 7]], loc=(r * math.cos(a), r * math.sin(a), Z0 + t * H - .1), s=g)
 # luzinhas
 luz = bola.copy(); luz.materials.append(quente)
 for i in range(420):
@@ -108,7 +110,7 @@ def presente(x, y, l, p, a, rot, m, fita):
 cx_ci = mat('cx_ciano', (.0, .30, .38), .1, .3, coat=.6); cx_br = mat('cx_branca', (.8, .84, .86), 0, .35, coat=.4); cx_am = mat('cx_amarela', (1, .52, .02), 0, .32, coat=.6); cx_es = mat('cx_escura', (.004, .05, .065), .2, .25, coat=1)
 presente(-2.0, -1.7, 1.15, 1.0, .95, .35, cx_ci, ouro); presente(-.75, -2.35, .85, .8, .62, -.25, cx_am, perola); presente(1.95, -1.6, 1.2, 1.05, 1.15, -.4, cx_es, ouro)
 presente(.75, -2.3, .95, .85, .78, .3, cx_br, ciano); presente(2.75, -2.3, .7, .7, .55, .2, cx_am, perola); presente(-2.95, -2.2, .72, .7, .6, -.2, cx_br, ouro)
-for x, y, g, k in ((-1.5, -3.1, .2, 0), (.05, -3.2, .16, 1), (1.6, -3.0, .22, 0), (2.1, -3.35, .14, 2), (-2.3, -3.3, .13, 1)): obj('b', bolas[k], loc=(x, y, g), s=g)
+for x, y, g, k in ((-1.5, -3.1, .2, 1), (.05, -3.2, .17, 0), (1.6, -3.0, .22, 1), (2.1, -3.35, .15, 2), (-2.3, -3.3, .14, 0)): obj('b', bolas[k], loc=(x, y, g), s=g)
 
 # chão espelhado e fundo com luzes desfocadas
 bpy.ops.mesh.primitive_plane_add(size=120, location=(0, 0, 0)); chao = mat('chao', (.004, .035, .045), .0, .16, coat=1); bpy.context.object.data.materials.append(chao)
@@ -128,8 +130,8 @@ area((-7, -9, 9), (0, 0, 3), 5, 1500, (1, .86, .68)); area((8, -6, 5), (0, 0, 3)
 area((-6, 7, 7), (0, 0, 4), 4, 1500, (.15, .75, 1)); area((6.5, 7, 8), (0, 0, 4), 4, 1500, (.15, .75, 1)); area((-3.2, -4, 9), (0, 0, 7.15), 1.6, 330, (1, .84, .55)); area((3.5, -4, 6), (0, 0, 7.15), 1.2, 60, (1, .6, .3)); area((0, -11, 1.5), (0, -1, 1), 5, 160, (1, .8, .6))
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.004, .035, .048, 1); w.node_tree.nodes['Background'].inputs[1].default_value = .55
 
-cam = bpy.data.cameras.new('cam'); cam.sensor_fit = 'VERTICAL'; cam.angle = .76; cam.dof.use_dof = True; cam.dof.focus_distance = 13.2; cam.dof.aperture_fstop = .4
-o = bpy.data.objects.new('cam', cam); col.objects.link(o); o.location = (0, -15, 1.35); o.rotation_euler = (Vector((0, 0, 3.98)) - o.location).to_track_quat('-Z', 'Y').to_euler(); sc.camera = o
+cam = bpy.data.cameras.new('cam'); cam.sensor_fit = 'VERTICAL'; cam.angle = .82; cam.dof.use_dof = True; cam.dof.focus_distance = 13.2; cam.dof.aperture_fstop = .4
+o = bpy.data.objects.new('cam', cam); col.objects.link(o); o.location = (0, -15, 1.35); o.rotation_euler = (Vector((0, 0, 4.35)) - o.location).to_track_quat('-Z', 'Y').to_euler(); sc.camera = o
 
 sc.render.engine = 'CYCLES'; c = sc.cycles; c.device = 'CPU'; c.samples = am; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 6; c.sample_clamp_indirect = 6; c.adaptive_threshold = .02
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 1080, 1350, esc
