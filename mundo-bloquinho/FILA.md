@@ -68,6 +68,13 @@ LIMITE: sem verificação de telefone o YouTube aceitou só 4 envios por dia (24
 ## Longos extras (pedido do dono 24/12)
 - 03/01 12h – coletanea1-6-historinhas.mp4 – título: "6 HISTORINHAS DO MUNDO BLOQUINHO 🎄🍦🏎️ Coletânea de 5 minutos | Historinha 3D" – descrição: "Seis historinhas seguidas com Tuca, Lili, o Prefeito Bigode e o Biscoito! 🧱\n0:00 Abertura\n0:03 O Mistério do Sorvete Sumido\n0:58 A Árvore de Natal da Praça\n1:50 O Presente de Natal Gigante\n2:36 A Grande Corrida de Carrinhos\n3:21 Piquenique com Chuva e Arco-íris\n4:07 Os Truques do Biscoito" + hashtags + 2 linhas finais.
 
+## Situação em 25/12 18h15 (Brasília)
+- Studio conferido: programados 26, 27 e 28/12 só 12h (longo) e 18h (Short). Faltam enviar os de 15h (shortt) e 20h (shortv) desses dias.
+- Tentativa de envio de shortt-6 às 18h15: "O limite diário de envios foi alcançado" (janela fechada, nenhum rascunho ficou). vidIQ só tem o Capivuca; Metricool só outro canal.
+- PRÓXIMOS ENVIOS, nesta ordem: 26/12 15h shortt-6 | 26/12 20h shortv-5 | 27/12 15h shortt-7 | 27/12 20h shortv-6 | 28/12 15h shortt-8 | 28/12 20h shortv-7 | depois 29/12 (ep8 12h, shortt-9 15h, short8 18h, shortv-8 20h) e assim por diante.
+- Com 4 envios por dia não dá para tirar o atraso: o dono precisa fazer a verificação em youtube.com/verify.
+- Arquivos prontos até 02/01 (4 itens por dia) + coletânea 03/01: não precisa produzir agora.
+
 ## Banner e foto do canal
 - Trocados em 24/12 (Tuca, Lili, Prefeito e Biscoito). Arquivos em mundo-bloquinho/marca/ (marca.py gera de novo).
 
