@@ -30,21 +30,9 @@ const planta = (x, y, r, cor = '#00a9bd') => `<svg viewBox="0 0 900 560" style="
 <g transform="translate(${x} ${y})"><rect x="-46" y="-6" width="92" height="38" rx="10" fill="#04242e"/><path d="M-28-6v-44M28-6v-44" stroke="#04242e" stroke-width="9" stroke-linecap="round"/><circle cx="-20" cy="13" r="6" fill="#37d3df"/><circle cx="2" cy="13" r="6" fill="#ffcd22"/></g></svg>`;
 const sup = 'linear-gradient(#04242ef5,#04242ec9 34%,#04242e00 62%,#04242e00 80%,#04242ed9)';
 const app = (i, t) => `<i style="display:block;width:${t}px;height:${t}px;border-radius:${t * .23}px;background:url(${img('apps.webp')}) ${-(i % 6) * t}px ${-Math.floor(i / 6) * t}px/${t * 6}px ${t * 5}px"></i>`;
-// Natal: pisca-pisca sobre a foto das casas (coordenadas da imagem 1080x1350)
-const pisca = (() => {
- const cor = ['#ffcd22', '#ff5a4d', '#ffffff', '#37d3df']; let k = 0, fio = '', luz = '';
- const lamp = (x, y, r = 11) => { const c = cor[k++ % 4]; luz += `<circle cx="${x}" cy="${y}" r="${r * 2.8}" fill="${c}" opacity=".55" filter="url(#b)"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`; };
- const varal = (x1, y1, x2, y2, n, barriga = 20) => { for (let i = 0; i < n; i++) { const p = t => [x1 + (x2 - x1) * t, y1 + (y2 - y1) * t], [ax, ay] = p(i / n), [bx, by] = p((i + 1) / n), mx = (ax + bx) / 2, my = (ay + by) / 2; fio += `M${ax} ${ay}Q${mx} ${my + barriga * 2} ${bx} ${by}`; lamp(mx, my + barriga + 6); lamp(bx, by + 4); } };
- varal(0, 578, 500, 540, 4, 16); varal(500, 540, 585, 726, 2, 6); varal(-10, 802, 585, 730, 5, 18);
- varal(578, 530, 1000, 494, 4, 14); varal(1000, 494, 1090, 650, 2, 6); varal(672, 718, 1090, 662, 4, 18);
- const arvore = (cx, cy, r) => { for (const [f, n] of [[-.5, 2], [-.05, 3], [.42, 3]]) { const w = r * Math.sqrt(1 - f * f) * .88, y = cy + f * r; fio += `M${cx - w} ${y - 12}Q${cx} ${y + 46} ${cx + w} ${y - 12}`; for (let i = 0; i < n; i++) { const t = (i + .5) / n; lamp(cx - w + 2 * w * t, y - 12 + 116 * t * (1 - t), 10); } }
-  const e = Array.from({ length: 10 }, (_, i) => { const q = i % 2 ? 17 : 40, g = -Math.PI / 2 + i * Math.PI / 5; return `${cx + q * Math.cos(g)},${cy - r - 14 + q * Math.sin(g)}`; }).join(' ');
-  luz += `<circle cx="${cx}" cy="${cy - r - 14}" r="62" fill="#ffcd22" opacity=".6" filter="url(#b)"/><polygon points="${e}" fill="#ffcd22" stroke="#ffcd22" stroke-width="6" stroke-linejoin="round"/>`; };
- arvore(588, 840, 96); arvore(853, 800, 86);
- return `<svg class="bg" viewBox="0 0 1080 1350"><defs><filter id="b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="13"/></filter></defs><path d="${fio}" fill="none" stroke="#02161b" stroke-width="4"/>${luz}</svg>`;
-})();
 const pecas = {
- '15-natal': foto('casa.webp', sup, `${pisca}<h1>Feliz Natal, Aparecida!</h1><p class="s">Hoje, o melhor sinal é um abraço apertado.</p><div class="f">${logo}${at}</div>`, '50% 60%'),
+ // cena 3D: natal3d.py gera natal3d.webp
+ '15-natal': p('es', `<img class="bg" src="${img('natal3d.webp')}"><div class="bg" style="background:linear-gradient(#021a21e6,#021a2100 24%,#021a2100 84%,#021a21d9)"></div><h1 style="text-align:center;font-size:158px;white-space:nowrap;margin-top:-26px">Feliz Natal</h1><div class="f" style="margin-bottom:-36px">${logo}${at}</div>`),
  '01-apresentacao': p('es" style="background:#024a5c', `<img class="bg" style="top:200px;object-position:50% 0" src="${img('hero-m.webp')}"><div class="bg" style="background:linear-gradient(#024a5c 15%,#024a5c00 34%,#04242e00 78%,#04242ee6)"></div><h1>A fibra que liga Aparecida de Goiânia</h1><p class="s">Casas, empresas e condomínios.</p><div class="f">${logo}${zap}</div>`),
  '02-planos': p('es', `<h1>Escolha a sua velocidade</h1><div style="margin-top:60px">${planos.map(([m, v]) => `<div class="l"><span><b>${m}</b><i>mega</i></span><span class="v">R$ ${v}<small> /mês</small></span></div>`).join('')}</div><p class="s" style="margin-top:14px">Instalação grátis onde há cobertura. Wi-Fi incluso.</p><div class="f">${logo}${zap}</div>`),
  '04-ano-novo': foto('casa.webp', sup, `<h1>Feliz 2027, Aparecida!</h1><p class="s">Obrigado por deixar a WLNET fazer parte da sua casa e do seu trabalho.</p><div class="f">${logo}${at}</div>`, '50% 60%'),
