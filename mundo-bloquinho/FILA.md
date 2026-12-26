@@ -104,3 +104,10 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
   - short14 Casa assombrada — programado 26/12 15:00 (0kvVHJHVgNE)
   - short15 Rico vs pobre — programado 26/12 20:00 (yqwpTOkKrog)
 - Falta: s16, s17, s18 (renderizando) -> 27/12 9h/15h/20h depois de conferidos.
+
+## 26/12 ~11h30 — tarefa diária (envios pelo Studio)
+- 27/12 15h – OS TRUQUES DO BISCOITO 🎬 Amanhã às 12h! (shortt-7) – 6LG0MDFWqpE
+- 27/12 20h – PIQUENIQUE COM CHUVA E ARCO-ÍRIS Historinha completa (shortv-6) – FbzOrrndHnM
+- 28/12 15h – SHOW DE TALENTOS NA PRAÇA 🎬 Amanhã às 12h! (shortt-8) – 15GGM-o0aN8
+- 28/12 20h – OS TRUQUES DO BISCOITO Historinha completa (shortv-7) – Vnm8pB_Wf_0
+- 29/12 12h – SHOW DE TALENTOS NA PRAÇA (ep8) – Jm4E7w7fbMM
