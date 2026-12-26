@@ -83,7 +83,14 @@ LIMITE: sem verificação de telefone o YouTube aceitou só 4 envios por dia (24
 
 ## ESTILO NOVO (teste pedido pelo dono em 26/12/2026 – modelo dos canais de Shorts de Roblox que mais crescem)
 Shorts de 25-35 s, conflito no 1º segundo, formatos NOOB vs PRO, RICO vs POBRE, terror leve, desafio. Títulos com gancho (textos-estilo-novo.md).
-Esperando aprovação do dono:
+APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguardando envio (títulos/descrições em textos-estilo-novo.md), um por dia às 15h, começando no primeiro dia livre:
 - short13-noob-pro-lava.mp4 – NOOB vs PRO no PARKOUR DE LAVA
 - short14-casa-assombrada.mp4 – ENTRAMOS NA CASA ASSOMBRADA
 - short15-rico-pobre.mp4 – RICO vs POBRE na Cidade Bloquinho
+
+### Configurar o canal para o estilo novo (fazer no Studio quando o computador estiver ligado)
+- Descrição do canal: "Historinhas 3D de blocos: NOOB vs PRO, RICO vs POBRE, desafios e casas assombradas na Cidade Bloquinho! Shorts novos todo dia. Canal de animação original. Não tem ligação com a Roblox Corporation."
+- Palavras-chave do canal: roblox, historinha roblox, noob vs pro, rico vs pobre, roblox shorts, parkour, obby, casa assombrada, desenho 3d.
+- Playlists: "NOOB vs PRO", "RICO vs POBRE", "Terror leve", "Historinhas da Cidade Bloquinho".
+- Shorts do estilo novo: categoria Jogos, idioma Português (Brasil), "Sim, é conteúdo para crianças".
+- Ritmo novo: 3 Shorts por dia (9h, 15h, 20h) + 1 longo por semana.
