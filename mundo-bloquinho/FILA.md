@@ -94,3 +94,13 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 - Playlists: "NOOB vs PRO", "RICO vs POBRE", "Terror leve", "Historinhas da Cidade Bloquinho".
 - Shorts do estilo novo: categoria Jogos, idioma Português (Brasil), "Sim, é conteúdo para crianças".
 - Ritmo novo: 3 Shorts por dia (9h, 15h, 20h) + 1 longo por semana.
+
+## 26/12 10h50 — canal configurado para o estilo novo (feito)
+- Descrição do canal trocada (NOOB vs PRO, RICO vs POBRE, desafios, casas assombradas).
+- Palavras-chave salvas: roblox, historinha roblox, noob vs pro, rico vs pobre, roblox shorts, parkour, obby, casa assombrada, desenho 3d, mundo bloquinho.
+- Playlists criadas: NOOB vs PRO 🔥 (PLexfSPNugub4), RICO vs POBRE 💰 (PLPNgXAhxkVoM), Terror leve 👻 (PLdd63_agTK0Y).
+- Postados (estilo novo):
+  - short13 NOOB vs PRO lava — PÚBLICO 26/12 ~10h45 (sbrS5F0Rh_8)
+  - short14 Casa assombrada — programado 26/12 15:00 (0kvVHJHVgNE)
+  - short15 Rico vs pobre — programado 26/12 20:00 (yqwpTOkKrog)
+- Falta: s16, s17, s18 (renderizando) -> 27/12 9h/15h/20h depois de conferidos.
