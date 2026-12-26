@@ -80,3 +80,10 @@ LIMITE: sem verificação de telefone o YouTube aceitou só 4 envios por dia (24
 
 ## Esperando aprovação do dono
 (nenhum)
+
+## ESTILO NOVO (teste pedido pelo dono em 26/12/2026 – modelo dos canais de Shorts de Roblox que mais crescem)
+Shorts de 25-35 s, conflito no 1º segundo, formatos NOOB vs PRO, RICO vs POBRE, terror leve, desafio. Títulos com gancho (textos-estilo-novo.md).
+Esperando aprovação do dono:
+- short13-noob-pro-lava.mp4 – NOOB vs PRO no PARKOUR DE LAVA
+- short14-casa-assombrada.mp4 – ENTRAMOS NA CASA ASSOMBRADA
+- short15-rico-pobre.mp4 – RICO vs POBRE na Cidade Bloquinho

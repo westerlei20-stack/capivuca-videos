@@ -13,14 +13,15 @@ falas = []
 cena_at = "x"
 for i, linha in enumerate(rot):
     quem, txt, pausa = linha[:3]
-    if len(linha) > 3: cena_at = linha[3]
+    if len(linha) > 3 and linha[3]: cena_at = linha[3]
+    tela = linha[4] if len(linha) > 4 else txt
     sid, pitch, vel = VOZ[quem]
     f0, f1 = f"vozes/{i:02d}_raw.wav", f"vozes/{i:02d}.wav"
     sf.write(os.path.join(D, f0), kk.gen(txt, sid=sid, speed=vel), SR)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(D, f0), "-af",
                     f"asetrate={int(SR * pitch)},aresample={SR},atempo={1 / pitch:.4f}", os.path.join(D, f1)], check=True)
     d = len(sf.read(os.path.join(D, f1))[0]) / SR
-    falas.append(dict(i=i, quem=quem, texto=txt, ini=round(t, 3), fim=round(t + d, 3), arq=f1, cena=cena_at))
+    falas.append(dict(i=i, quem=quem, texto=tela, ini=round(t, 3), fim=round(t + d, 3), arq=f1, cena=cena_at))
     t += d + 0.3 + pausa
 total = t + 1.2
 voz = np.zeros(int(SR * total) + SR)
