@@ -111,3 +111,9 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 - 28/12 15h – SHOW DE TALENTOS NA PRAÇA 🎬 Amanhã às 12h! (shortt-8) – 15GGM-o0aN8
 - 28/12 20h – OS TRUQUES DO BISCOITO Historinha completa (shortv-7) – Vnm8pB_Wf_0
 - 29/12 12h – SHOW DE TALENTOS NA PRAÇA (ep8) – Jm4E7w7fbMM
+- 29/12 18h – BRINCADEIRA DE ESTÁTUA! (short8) – q9MQcTQnLvo
+- 29/12 20h – SHOW DE TALENTOS NA PRAÇA Historinha completa (shortv-8) – rmAIgoPn62E
+- Às ~11h40 (Brasília) apareceu "O limite diário de envios foi alcançado" no shortt-9 (janela fechada, nenhum rascunho ficou).
+- SITUAÇÃO: 26, 27 e 28/12 completos (12h, 15h, 18h, 20h). 29/12 tem 12h, 18h e 20h; falta o 15h.
+- PRÓXIMOS ENVIOS, nesta ordem: 29/12 15h shortt-9 | 30/12 12h ep9 | 30/12 15h shortt-10 | 30/12 18h short9 | 30/12 20h shortv-9 | depois 31/12...
+- ATENÇÃO outra sessão: os horários 15h e 20h de 27/12 já estão ocupados (shortt-7 e shortv-6). Os Shorts s16, s17, s18 (estilo novo) ainda não foram enviados: programe-os em horários livres (ex.: 9h) ou nos dias seguintes. O limite de hoje já foi usado.
