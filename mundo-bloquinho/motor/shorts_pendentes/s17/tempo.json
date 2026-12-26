@@ -1,0 +1,92 @@
+{
+ "total": 26.032,
+ "cenas": {
+  "x": [
+   0,
+   26.032
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "Desafio: o chão vai virar lava em três segundos!",
+   "ini": 0.6,
+   "fim": 3.894,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "lili",
+   "texto": "Rápido, Tuca! Sobe na caixa!",
+   "ini": 4.394,
+   "fim": 6.477,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "narr",
+   "texto": "Três, dois, um...",
+   "ini": 7.077,
+   "fim": 8.617,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "narr",
+   "texto": "O chão virou lava!",
+   "ini": 9.317,
+   "fim": 10.953,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "tuca",
+   "texto": "Eu consegui subir!",
+   "ini": 11.653,
+   "fim": 13.337,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "narr",
+   "texto": "Mas o Prefeito ficou no chão!",
+   "ini": 13.937,
+   "fim": 16.051,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "prefeito",
+   "texto": "Ai, ai! Esquenta o pé!",
+   "ini": 16.551,
+   "fim": 18.407,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "lili",
+   "texto": "Pula aqui, Prefeito!",
+   "ini": 19.007,
+   "fim": 20.638,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  },
+  {
+   "i": 8,
+   "quem": "narr",
+   "texto": "Você conseguiria fugir da lava?",
+   "ini": 21.438,
+   "fim": 23.932,
+   "arq": "vozes/08.wav",
+   "cena": "x"
+  }
+ ]
+}
