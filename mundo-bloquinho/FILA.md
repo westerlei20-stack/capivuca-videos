@@ -117,3 +117,7 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 - SITUAÇÃO: 26, 27 e 28/12 completos (12h, 15h, 18h, 20h). 29/12 tem 12h, 18h e 20h; falta o 15h.
 - PRÓXIMOS ENVIOS, nesta ordem: 29/12 15h shortt-9 | 30/12 12h ep9 | 30/12 15h shortt-10 | 30/12 18h short9 | 30/12 20h shortv-9 | depois 31/12...
 - ATENÇÃO outra sessão: os horários 15h e 20h de 27/12 já estão ocupados (shortt-7 e shortv-6). Os Shorts s16, s17, s18 (estilo novo) ainda não foram enviados: programe-os em horários livres (ex.: 9h) ou nos dias seguintes. O limite de hoje já foi usado.
+
+## 26/12 12h — limite diário do YouTube alcançado
+- short16-noob-pro-construindo.mp4 está PRONTO no repo, conferido, NÃO enviado (limite). Enviar 27/12 9h. Título: "NOOB vs PRO construindo uma CASA 🏠 Olha o que o noob fez! #shorts". Descrição: "A Lili é pro e fez uma casa perfeita... o Tuca é noob e fez uma torre tortinha! Mas no final o Biscoito ganhou um presente 🐶" + rodapé padrão.
+- s17 (O chão virou lava) e s18 (Rico vs Pobre no lanche): roteiro, vozes e cena.py prontos em motor/shorts_pendentes/. Se o mp4 não estiver no repo, renderizar com o motor (FORMATO=v; roda.py, som_s.py, junta_s.py com as legendas "O CHÃO|VIROU LAVA!" e "RICO vs POBRE|NO LANCHE!"), conferir e programar 27/12 15h e 20h (ou próximos horários livres).
