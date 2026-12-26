@@ -14,16 +14,16 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | 25/12 | 17h | Música do Banho 13 (15k0oB5ZITg), com miniatura | programado (enviado 24/12) |
 | 26/12 | 12h | Short Hora do banho 14 (5v20TN4R_ss) | programado (enviado 25/12) |
 | 26/12 | 17h | Short Patinho 15 (j8o59M8SAbU) | programado (enviado 25/12) |
+| 27/12 | 12h | Vamos Contar 16 (jhMHtCSAp60), com miniatura | programado (enviado 26/12) |
+| 27/12 | 17h | Short Os números 17 (ius47mrAAVk) | programado (enviado 26/12) |
+| 28/12 | 12h | Short Passarinhos 18 (spzzLTARuPc) | programado (enviado 26/12) |
 
 ## Regra do dono (23/12/2026): sem frase escrita na tela. Todo vídeo novo (longo e Shorts) termina com 5 s em que o Nino diz "Não esqueça de curtir nosso vídeo" e a Pipa "e de seguir nosso canal!" (projeto/outro). A descrição do vídeo longo começa com "👍 Não esqueça de deixar seu joinha e seguir nosso canal!". 13, 14 e 15 já têm o final. Versões novas dos Shorts já enviados: 2-arco-iris-v2, 11-short-hora-de-dormir-v2, 12-short-estrelas-v2 (1-cade-o-amarelo-v2 não deu tempo). O dono CONFIRMOU a troca em 23/12: as versões antigas (bcVLMnI2GFs, qQdxgBEgwU0, QzC1cJm9ntw) foram postas como PRIVADAS e não saem; NÃO publique de novo os antigos. As -v2 estão abaixo em "Prontos".
 
-## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 26/12 → 16, 17 e 18; 27/12 → 19, 20 e 21; 28/12 → 22, 23 e 24; 29/12 → 25. (O limite de 25/12 já foi usado com 12-v2, 14 e 15.) O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
+## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 27/12 → 19, 20 e 21; 28/12 → 22, 23 e 24; 29/12 → 25. (16, 17 e 18 enviados em 26/12; limite de 26/12 usado.) O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
 | Data | Hora | Arquivo | Título | Descrição (Shorts: + linha da música completa) |
 |---|---|---|---|---|
 
-| 27/12 | 12h | 16-os-numeros.mp4 (miniatura mini/numeros.jpg) | Vamos Contar! 🔢 Música dos Números 1 a 5 | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) Um, dois, três, quatro, cinco! O Nino e a Pipa contam o sol, as borboletas, as joaninhas, os peixinhos e os passarinhos da mata. Música infantil para aprender os números de 1 a 5, com letra na tela. Para crianças de 2 a 5 anos. Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa! Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #Números #Capivuca |
-| 27/12 | 17h | 17-short-os-numeros.mp4 | Um, dois, três, quatro, cinco! 🖐️ #Shorts | Capivuca | Conte nos dedinhos com o Nino e a Pipa! 🖐️ A Música dos Números completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #Números #Capivuca |
-| 28/12 | 12h | 18-short-passarinhos.mp4 | Cinco passarinhos, piu, piu! 🐦 Vamos contar? #Shorts | Capivuca | Quatro peixinhos, cinco passarinhos... conte junto! 🐦 A Música dos Números completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #Números #Capivuca |
 
 | 28/12 | 17h | 19-coletanea-1.mp4 (miniatura mini/coletanea1.jpg) | 10 Minutos de Músicas Infantis 🎵 Números, Banho, Lavar as Mãos, Trenzinho e Dormir | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) 10 minutos de músicas com o Nino e a Pipa: Vamos Contar (0:00), Hora do Banho (1:50), Lava a Mãozinha (3:29), Trenzinho da Mata (5:33) e Hora de Dormir (7:55). Para crianças de 2 a 5 anos. Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa! Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #Coletânea #Capivuca |
 | 29/12 | 12h | 20-fazendinha.mp4 (miniatura mini/fazendinha.jpg) | Na Fazendinha 🐮🐷 Música dos Animais da Fazenda | Imite os Bichos | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) Mu, óinc, có, mé! O Nino e a Pipa visitam a fazendinha e imitam a vaquinha, o porquinho, a galinha e a ovelhinha. Música infantil dos sons dos animais, com letra na tela, para cantar e imitar junto. Para crianças de 2 a 5 anos. Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa! Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
@@ -54,3 +54,4 @@ Quando chegar lá, o dono faz sozinho: app YouTube Studio > Ganhar dinheiro > In
 | 23/12/2026 | 9 | 1.885 |
 | 24/12/2026 | 9 | 2.656 |
 | 25/12/2026 | 11 | 3.245 |
+| 26/12/2026 | 14 | 3.728 |
