@@ -1,0 +1,83 @@
+{
+ "total": 25.35,
+ "cenas": {
+  "x": [
+   0,
+   25.35
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "RICO contra POBRE na hora do lanche!",
+   "ini": 0.6,
+   "fim": 3.194,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "prefeito",
+   "texto": "Meu lanche é um bolo de ouro gigante!",
+   "ini": 3.794,
+   "fim": 6.326,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "tuca",
+   "texto": "E o meu é um pãozinho.",
+   "ini": 6.926,
+   "fim": 8.712,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "narr",
+   "texto": "Mas o bolo de ouro era duro como pedra!",
+   "ini": 9.412,
+   "fim": 12.233,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "prefeito",
+   "texto": "Ai, ai! Meu dente!",
+   "ini": 12.833,
+   "fim": 14.381,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "tuca",
+   "texto": "Quer dividir o meu pãozinho, Prefeito?",
+   "ini": 15.081,
+   "fim": 17.665,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "narr",
+   "texto": "E os dois lancharam juntos!",
+   "ini": 18.365,
+   "fim": 20.56,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "narr",
+   "texto": "Você divide o seu lanche?",
+   "ini": 21.26,
+   "fim": 23.25,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  }
+ ]
+}

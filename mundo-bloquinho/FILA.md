@@ -121,3 +121,18 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 ## 26/12 12h — limite diário do YouTube alcançado
 - short16-noob-pro-construindo.mp4 está PRONTO no repo, conferido, NÃO enviado (limite). Enviar 27/12 9h. Título: "NOOB vs PRO construindo uma CASA 🏠 Olha o que o noob fez! #shorts". Descrição: "A Lili é pro e fez uma casa perfeita... o Tuca é noob e fez uma torre tortinha! Mas no final o Biscoito ganhou um presente 🐶" + rodapé padrão.
 - s17 (O chão virou lava) e s18 (Rico vs Pobre no lanche): roteiro, vozes e cena.py prontos em motor/shorts_pendentes/. Se o mp4 não estiver no repo, renderizar com o motor (FORMATO=v; roda.py, som_s.py, junta_s.py com as legendas "O CHÃO|VIROU LAVA!" e "RICO vs POBRE|NO LANCHE!"), conferir e programar 27/12 15h e 20h (ou próximos horários livres).
+
+## 27/12 ~10h20 (Brasília) — tarefa diária
+- Studio conferido (Shorts): 27/12 = 3 (15h shortt-7, 18h Mais alto, 20h shortv-6) | 28/12 = 3 | 29/12 = 2 (18h Estátua, 20h shortv-8) | 30/12 = NENHUM.
+- Longos programados: só até 29/12 (ep8). ep9 (30/12 12h) ainda não enviado.
+- Tentativas de envio às 9h20 e 10h20: "O limite diário de envios foi alcançado" (nenhum rascunho ficou). O limite parece contar 24 h a partir dos envios de ontem (~10h45–11h40).
+- PRODUZIDOS na nuvem e no repo (conferidos com reconhecedor de fala e quadros):
+  - short17-chao-lava.mp4 (26 s) – título: "O CHÃO VIROU LAVA 🔥 Quem consegue fugir? #shorts" – descrição: "Desafio: o chão vai virar lava em três segundos! O Tuca e a Lili subiram nas caixas... mas o Prefeito ficou no chão! 😱" + rodapé padrão. Playlist NOOB vs PRO 🔥.
+  - short18-rico-pobre-lanche.mp4 (25 s) – título: "RICO vs POBRE na hora do LANCHE 💰 Bolo de ouro ou pãozinho? #shorts" – descrição: "O Prefeito tem um bolo de ouro gigante, o Tuca tem um pãozinho... mas o bolo era duro como pedra! 😂" + rodapé padrão. Playlist RICO vs POBRE 💰.
+- PRÓXIMOS ENVIOS (Shorts, nesta ordem):
+  1. short16 NOOB vs PRO construindo → 30/12 09:00
+  2. short17 Chão de lava → 30/12 15:00
+  3. short18 Rico vs Pobre lanche → 31/12 09:00
+  4. shortv-9 Festa de Ano Novo Historinha completa → 30/12 20:00
+  5. depois: ep9 (longo 30/12 12h), short9 Desejos, shortt-9 ...
+- Computador ligado, mas a pasta Desktop\Mundo Bloquinho não está conectada nesta sessão: mp4 novos não foram copiados.
