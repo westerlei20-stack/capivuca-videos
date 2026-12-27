@@ -136,3 +136,16 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
   4. shortv-9 Festa de Ano Novo Historinha completa → 30/12 20:00
   5. depois: ep9 (longo 30/12 12h), short9 Desejos, shortt-9 ...
 - Computador ligado, mas a pasta Desktop\Mundo Bloquinho não está conectada nesta sessão: mp4 novos não foram copiados.
+
+## 27/12 ~11h05 (Brasília) — envios feitos (o limite liberou; 8 envios sem bloqueio)
+- 29/12 15h – FESTA DE ANO NOVO NA CIDADE BLOQUINHO 🎬 Amanhã às 12h! (shortt-9) – yyK9vVMzvko
+- 30/12 09h – NOOB vs PRO construindo uma CASA (short16) – QSGNNZ1vruI – playlist NOOB vs PRO 🔥
+- 30/12 12h – FESTA DE ANO NOVO NA CIDADE BLOQUINHO 🎆 Historinha 3D (ep9, longo) – cjhr93O-7ns
+- 30/12 15h – O CHÃO VIROU LAVA (short17) – 6a-XqOm2cFw – playlist NOOB vs PRO 🔥
+- 30/12 20h – FESTA DE ANO NOVO ... Historinha completa (shortv-9) – S6YHCpeWjdM
+- 31/12 09h – RICO vs POBRE na hora do LANCHE (short18) – oLwRRT17VyU – playlist RICO vs POBRE 💰
+- 31/12 15h – DESEJOS DE ANO NOVO (short9) – nFaZ2pEXPwY
+- 31/12 20h – O RELÓGIO DA PRAÇA PAROU! Historinha completa (shortv-10) – hZzx8zXSP_s
+- SITUAÇÃO: Shorts programados 3 por dia até 31/12 (29/12 agora tem 15h, 18h e 20h). Longo programado até 30/12.
+- PRÓXIMOS ENVIOS: 31/12 12h ep10 (longo) | 01/01: shortt-12? não — ordem: 30/12 15h já ocupado, então shortt-10 (Relógio amanhã) fica sem horário; usar 01/01 9h/15h/20h com estilo novo primeiro.
+- PRODUZIR: não há mais Shorts do estilo novo prontos. Fazer s19, s20, s21 (estilo novo) para 01/01 e 02/01. Prontos antigos aprovados: short10, short11, short12, shortv-11, shortv-12, shortt-11, shortt-12, ep10, ep11, ep12.
