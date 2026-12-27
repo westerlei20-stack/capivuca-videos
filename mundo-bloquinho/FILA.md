@@ -147,5 +147,5 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 - 31/12 15h – DESEJOS DE ANO NOVO (short9) – nFaZ2pEXPwY
 - 31/12 20h – O RELÓGIO DA PRAÇA PAROU! Historinha completa (shortv-10) – hZzx8zXSP_s
 - SITUAÇÃO: Shorts programados 3 por dia até 31/12 (29/12 agora tem 15h, 18h e 20h). Longo programado até 30/12.
-- PRÓXIMOS ENVIOS: 31/12 12h ep10 (longo) | 01/01: shortt-12? não — ordem: 30/12 15h já ocupado, então shortt-10 (Relógio amanhã) fica sem horário; usar 01/01 9h/15h/20h com estilo novo primeiro.
+- PRÓXIMOS ENVIOS: 31/12 12h ep10 (longo) | 01/01 9h, 15h e 20h (estilo novo primeiro; senão short10/short11, shortv-11) | 01/01 12h ep11. shortt-10 ("Relógio amanhã") ficou sem horário em 30/12: não enviar.
 - PRODUZIR: não há mais Shorts do estilo novo prontos. Fazer s19, s20, s21 (estilo novo) para 01/01 e 02/01. Prontos antigos aprovados: short10, short11, short12, shortv-11, shortv-12, shortt-11, shortt-12, ep10, ep11, ep12.
