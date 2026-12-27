@@ -17,17 +17,17 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | 27/12 | 12h | Vamos Contar 16 (jhMHtCSAp60), com miniatura | programado (enviado 26/12) |
 | 27/12 | 17h | Short Os números 17 (ius47mrAAVk) | programado (enviado 26/12) |
 | 28/12 | 12h | Short Passarinhos 18 (spzzLTARuPc) | programado (enviado 26/12) |
+| 28/12 | 17h | Coletânea 1, 10 minutos 19 (06pNRLO4rl8), com miniatura | programado (enviado 27/12) |
+| 29/12 | 12h | Na Fazendinha 20 (lcnuFDuZuEE), com miniatura | programado (enviado 27/12) |
+| 29/12 | 17h | Short Imite a vaca 21 (Jggaa1ZRm-U) | programado (enviado 27/12) |
 
 ## Regra do dono (23/12/2026): sem frase escrita na tela. Todo vídeo novo (longo e Shorts) termina com 5 s em que o Nino diz "Não esqueça de curtir nosso vídeo" e a Pipa "e de seguir nosso canal!" (projeto/outro). A descrição do vídeo longo começa com "👍 Não esqueça de deixar seu joinha e seguir nosso canal!". 13, 14 e 15 já têm o final. Versões novas dos Shorts já enviados: 2-arco-iris-v2, 11-short-hora-de-dormir-v2, 12-short-estrelas-v2 (1-cade-o-amarelo-v2 não deu tempo). O dono CONFIRMOU a troca em 23/12: as versões antigas (bcVLMnI2GFs, qQdxgBEgwU0, QzC1cJm9ntw) foram postas como PRIVADAS e não saem; NÃO publique de novo os antigos. As -v2 estão abaixo em "Prontos".
 
-## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 27/12 → 19, 20 e 21; 28/12 → 22, 23 e 24; 29/12 → 25. (16, 17 e 18 enviados em 26/12; limite de 26/12 usado.) O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
+## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 28/12 → 22, 23 e 24; 29/12 → 25. (19, 20 e 21 enviados em 27/12; limite de 27/12 usado.) O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
 | Data | Hora | Arquivo | Título | Descrição (Shorts: + linha da música completa) |
 |---|---|---|---|---|
 
 
-| 28/12 | 17h | 19-coletanea-1.mp4 (miniatura mini/coletanea1.jpg) | 10 Minutos de Músicas Infantis 🎵 Números, Banho, Lavar as Mãos, Trenzinho e Dormir | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) 10 minutos de músicas com o Nino e a Pipa: Vamos Contar (0:00), Hora do Banho (1:50), Lava a Mãozinha (3:29), Trenzinho da Mata (5:33) e Hora de Dormir (7:55). Para crianças de 2 a 5 anos. Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa! Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #Coletânea #Capivuca |
-| 29/12 | 12h | 20-fazendinha.mp4 (miniatura mini/fazendinha.jpg) | Na Fazendinha 🐮🐷 Música dos Animais da Fazenda | Imite os Bichos | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal! (1ª linha) Mu, óinc, có, mé! O Nino e a Pipa visitam a fazendinha e imitam a vaquinha, o porquinho, a galinha e a ovelhinha. Música infantil dos sons dos animais, com letra na tela, para cantar e imitar junto. Para crianças de 2 a 5 anos. Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa! Vocal: CHiAKi (DiffSinger) #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
-| 29/12 | 17h | 21-short-imite-a-vaca.mp4 | Imite a vaca! 🐮 Mu, mu, mu! #Shorts | Capivuca | Agora é a sua vez: mu, mu! 🐮 A música Na Fazendinha completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
 | 30/12 | 12h | 22-short-imite-o-porco.mp4 | Imite o porquinho! 🐷 Óinc, óinc! #Shorts | Capivuca | O porquinho rola na lama... agora é a sua vez: óinc, óinc! 🐷 A música Na Fazendinha completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
 | 30/12 | 17h | 23-short-imite-a-galinha.mp4 | Imite a galinha! 🐔 Có, có, có! #Shorts | Capivuca | A galinha come milho no chão... agora é a sua vez: có, có! 🐔 A música Na Fazendinha completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
 | 31/12 | 12h | 24-short-imite-a-ovelha.mp4 | Imite a ovelha! 🐑 Mé, mé, mé! #Shorts | Capivuca | A ovelhinha fofinha de lã bem quentinha... agora é a sua vez: mé, mé! 🐑 A música Na Fazendinha completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
@@ -38,7 +38,7 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 REGRA NOVA (dono aprovou em 24/12/2026, depois da pesquisa dos canais que mais crescem): cada música nova = 1 vídeo longo + 4 a 5 Shorts (ex.: um "Imite o..." por bicho, contagem, refrão). Continua 2 posts por dia (12h e 17h), quase tudo Shorts; vídeos longos só 1 a 2 por semana. Uma vez por semana, uma COLETÂNEA longa (10 a 15 min) juntando vídeos longos já feitos, sem repetir o final falado no meio (cortar os 5 s finais de cada um) e com o final "curtir e seguir" só no fim; arquivo abaixo de 95 MB (-tune animation -b:v 1050k). Primeira coletânea: 19-coletanea-1.mp4 (28/12 17h). Próxima coletânea: por volta de 04/01.
 (Números e Banho já ficaram com 2 Shorts cada.)
 Feitas: 3 de 10 (Hora do Banho em projeto/v6; Os Números em projeto/v7, feita 24/12, BPM 100; Na Fazendinha em projeto/v8, feita 25/12, BPM 104: 1 longo 20 + 5 Shorts 21-25, 4 deles "Imite a/o...").
-Próxima música: 4 Bom Dia (rotina da manhã), quando restarem 3 dias de fila (por volta de 29/12).
+Próxima música: 4 Bom Dia (rotina da manhã), quando restarem 3 dias de fila (a partir de 28/12: a fila acaba em 31/12).
 Temas, na ordem (reordenado em 24/12 pelo pedido do dono de seguir o que mais deu views): 1 Hora do Banho (feita), 2 Os Números (feita), 3 Fazendinha (feita), 4 Bom Dia (rotina da manhã), 5 Vamos Guardar os Brinquedos, 6 Cabeça e Corpo, 7 As Formas, 8 Chuva e Arco-íris do Tempo, 9 Frutinhas, 10 Parabéns pro Nino.
 
 ## Linha do canal (análise de 24/12/2026, pedido do dono: seguir o que mais rende)
@@ -55,3 +55,4 @@ Quando chegar lá, o dono faz sozinho: app YouTube Studio > Ganhar dinheiro > In
 | 24/12/2026 | 9 | 2.656 |
 | 25/12/2026 | 11 | 3.245 |
 | 26/12/2026 | 14 | 3.728 |
+| 27/12/2026 | 15 | 4.734 |
