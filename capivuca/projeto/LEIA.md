@@ -1,5 +1,6 @@
 # Código da Capivuca
-- v8/ = Na Fazendinha (mais recente; bichos e fazenda em art3.py: vaca, porco, galinha, ovelha, celeiro, cerca, palavra do som; asrall.py/asrsec.py conferem refrão e seções inteiras). v7/ = Os Números ( cenas novas em art2.py: sol, borboleta, joaninha, peixe, passarinho, galho, mao_conta, numero, bg_rio). v6/ = Hora do Banho.
+- v9/ = Bom Dia (mais recente; quarto, banheiro e cozinha; art4.py: bg_cozinha, mesa, copo, pão, maçã, gotas, zzz; asrline.py confere linha por linha; shorts.py usa SOMK para palavras menores no vertical). Final: projeto/outro/junta.sh video.mp4 oh.mp4|ov.mp4 saida.mp4.
+- v8/ = Na Fazendinha ( bichos e fazenda em art3.py: vaca, porco, galinha, ovelha, celeiro, cerca, palavra do som; asrall.py/asrsec.py conferem refrão e seções inteiras). v7/ = Os Números ( cenas novas em art2.py: sol, borboleta, joaninha, peixe, passarinho, galho, mao_conta, numero, bg_rio). v6/ = Hora do Banho.
 - v5/ = Hora de Dormir (Hora de Dormir): song.py (letra/melodia), art.py (personagens, quarto à noite, lua), film.py (cenas), mus.py (música), shorts.py, thumb.py
 - umi/ = voz cantada (canta.py, final.py) e conferência da letra (asrl.py). canta.py procura o OpenUtau em /home/claude/umi/cli; ajuste OU/SG se instalar em outro lugar.
 - vert.py = textos dos Shorts verticais
