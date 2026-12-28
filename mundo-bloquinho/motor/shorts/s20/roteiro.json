@@ -1,0 +1,11 @@
+[["narr", "Meia-noite no quarto do Tuca... tem alguém no guarda-roupa!", 0.3],
+ ["tuca", "Lili, você ouviu esse barulho?", 0.4],
+ ["lili", "Ouvi! Veio lá de dentro!", 0.3],
+ ["narr", "A porta abriu sozinha... e dois olhos brilharam no escuro!", 0.4],
+ ["tuca", "Ai, que medo! Quem está aí?", 0.4],
+ ["lili", "Vamos contar até três e abrir!", 0.3],
+ ["narr", "Um, dois, três!", 0.3],
+ ["prefeito", "Surpresa! Feliz Ano Novo!", 0.3],
+ ["narr", "Era o Prefeito Bigode, com uma festa surpresa!", 0.3],
+ ["tuca", "Que susto, Prefeito! Mas que festa legal!", 0.4],
+ ["narr", "Você teria coragem de abrir a porta?", 0.6]]

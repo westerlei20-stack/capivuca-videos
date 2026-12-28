@@ -1,0 +1,110 @@
+{
+ "total": 36.505,
+ "cenas": {
+  "x": [
+   0,
+   36.505
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "Desafio: atravessar o rio! NOOB contra PRO!",
+   "ini": 0.6,
+   "fim": 3.59,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "lili",
+   "texto": "Eu sou PRO! Vou construir uma ponte bem forte.",
+   "ini": 4.09,
+   "fim": 7.05,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "narr",
+   "texto": "Bloco por bloco... a ponte da Lili ficou perfeita!",
+   "ini": 7.65,
+   "fim": 10.966,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "tuca",
+   "texto": "Eu sou NOOB... vou usar um trampolim!",
+   "ini": 11.566,
+   "fim": 14.061,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "narr",
+   "texto": "O Tuca pulou bem alto...",
+   "ini": 14.661,
+   "fim": 16.757,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "tuca",
+   "texto": "Uhuuu! Eu estou voando!",
+   "ini": 17.257,
+   "fim": 19.087,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "narr",
+   "texto": "E caiu no rio! Que mergulho!",
+   "ini": 19.687,
+   "fim": 21.678,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "lili",
+   "texto": "Tuca! Aguenta firme!",
+   "ini": 22.378,
+   "fim": 24.038,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  },
+  {
+   "i": 8,
+   "quem": "narr",
+   "texto": "Mas quem salvou o Tuca foi o Biscoito, nadando!",
+   "ini": 24.638,
+   "fim": 27.758,
+   "arq": "vozes/08.wav",
+   "cena": "x"
+  },
+  {
+   "i": 9,
+   "quem": "tuca",
+   "texto": "Valeu, Biscoito! Você é o mais PRO de todos!",
+   "ini": 28.358,
+   "fim": 31.311,
+   "arq": "vozes/09.wav",
+   "cena": "x"
+  },
+  {
+   "i": 10,
+   "quem": "narr",
+   "texto": "E você? Fazia ponte ou trampolim?",
+   "ini": 32.011,
+   "fim": 34.405,
+   "arq": "vozes/10.wav",
+   "cena": "x"
+  }
+ ]
+}
