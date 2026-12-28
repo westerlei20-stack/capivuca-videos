@@ -1,3 +1,4 @@
 motor/tts/
 motor/shorts/*.log
 motor/shorts/s*/r/
+motor/shorts/s*/*.log
