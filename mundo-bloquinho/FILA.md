@@ -149,3 +149,22 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 - SITUAÇÃO: Shorts programados 3 por dia até 31/12 (29/12 agora tem 15h, 18h e 20h). Longo programado até 30/12.
 - PRÓXIMOS ENVIOS: 31/12 12h ep10 (longo) | 01/01 9h, 15h e 20h (estilo novo primeiro; senão short10/short11, shortv-11) | 01/01 12h ep11. shortt-10 ("Relógio amanhã") ficou sem horário em 30/12: não enviar.
 - PRODUZIR: não há mais Shorts do estilo novo prontos. Fazer s19, s20, s21 (estilo novo) para 01/01 e 02/01. Prontos antigos aprovados: short10, short11, short12, shortv-11, shortv-12, shortt-11, shortt-12, ep10, ep11, ep12.
+
+## 28/12 ~13h–15h (Brasília) — tarefa diária
+- Studio conferido antes: Shorts 28, 29, 30 e 31/12 já tinham 3 cada (9h/15h/20h ou 15h/18h/20h).
+- PRODUZIDOS (estilo novo, ~35-37 s, vozes conferidas no reconhecedor, quadros olhados):
+  - short19-noob-pro-rio.mp4 – "NOOB vs PRO no RIO 🌊 Ponte ou trampolim? #shorts" (motor/shorts/s19)
+  - short20-guarda-roupa.mp4 – "TEM ALGUÉM NO GUARDA-ROUPA 👀 Olha quem estava lá! #shorts" (s20, terror leve, final festa surpresa)
+  - short21-rico-pobre-ano-novo.mp4 – "RICO vs POBRE no ANO NOVO 💰🎆 Foguete de ouro ou estrelinha? #shorts" (s21)
+- ENVIADOS e programados:
+  - 31/12 12h – O RELÓGIO DA PRAÇA PAROU! ⏰ Historinha 3D (ep10, longo) – 0oCRXlBkAOE
+  - 01/01 09h – NOOB vs PRO no RIO (short19) – Hlxb_qEpaeY – playlist NOOB vs PRO 🔥
+  - 01/01 12h – VAMOS PLANTAR UMA ÁRVORE! 🌳🍎 Historinha 3D (ep11, longo) – 2Ak1d2kIF78
+  - 01/01 15h – TEM ALGUÉM NO GUARDA-ROUPA (short20) – ICa4pmqtaGo – playlist Terror leve 👻
+  - 01/01 20h – RICO vs POBRE no ANO NOVO (short21) – pSk5GjJQGcM – playlist RICO vs POBRE 💰
+  - 02/01 09h – BOLHAS DE SABÃO! 🫧 (short11) – STx62m1rdwQ
+  - 02/01 15h – ONDE ESTÁ O OSSO? 🦴 (short12) – WUOxqcpu3bM
+- ATENÇÃO: shortv-11-plantar-arvore.mp4 foi ENVIADO, mas o computador desligou antes de programar: ficou como RASCUNHO PRIVADO no Studio (título talvez "shortv 11 plantar arvore"). NÃO envie de novo: abra o rascunho ("Editar rascunho"), título "VAMOS PLANTAR UMA ÁRVORE! 🌳 Historinha completa #shorts", conteúdo para crianças, programar 02/01 20:00.
+- SITUAÇÃO: Shorts com 3 por dia até 01/01; 02/01 tem 2 (falta o 20h = rascunho acima). Longos até 01/01.
+- PRÓXIMOS: 02/01 20h (rascunho shortv-11) | 02/01 12h ep12 (longo) | 03/01 9h/15h/20h: produzir s22, s23, s24 no estilo novo (ou usar short10, shortv-12, shortt-12) | 03/01 12h coletânea.
+- Pasta Desktop\Mundo Bloquinho não estava conectada (sem pastas): mp4 novos não copiados para o computador.
