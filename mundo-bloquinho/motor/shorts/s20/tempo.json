@@ -1,0 +1,110 @@
+{
+ "total": 37.038,
+ "cenas": {
+  "x": [
+   0,
+   37.038
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "Meia-noite no quarto do Tuca... tem alguém no guarda-roupa!",
+   "ini": 0.6,
+   "fim": 4.295,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "tuca",
+   "texto": "Lili, você ouviu esse barulho?",
+   "ini": 4.895,
+   "fim": 7.194,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "lili",
+   "texto": "Ouvi! Veio lá de dentro!",
+   "ini": 7.894,
+   "fim": 9.726,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "narr",
+   "texto": "A porta abriu sozinha... e dois olhos brilharam no escuro!",
+   "ini": 10.326,
+   "fim": 14.092,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "tuca",
+   "texto": "Ai, que medo! Quem está aí?",
+   "ini": 14.792,
+   "fim": 16.711,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "lili",
+   "texto": "Vamos contar até três e abrir!",
+   "ini": 17.411,
+   "fim": 19.668,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "narr",
+   "texto": "Um, dois, três!",
+   "ini": 20.268,
+   "fim": 21.713,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "prefeito",
+   "texto": "Surpresa! Feliz Ano Novo!",
+   "ini": 22.313,
+   "fim": 24.47,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  },
+  {
+   "i": 8,
+   "quem": "narr",
+   "texto": "Era o Prefeito Bigode, com uma festa surpresa!",
+   "ini": 25.07,
+   "fim": 28.233,
+   "arq": "vozes/08.wav",
+   "cena": "x"
+  },
+  {
+   "i": 9,
+   "quem": "tuca",
+   "texto": "Que susto, Prefeito! Mas que festa legal!",
+   "ini": 28.833,
+   "fim": 31.471,
+   "arq": "vozes/09.wav",
+   "cena": "x"
+  },
+  {
+   "i": 10,
+   "quem": "narr",
+   "texto": "Você teria coragem de abrir a porta?",
+   "ini": 32.171,
+   "fim": 34.938,
+   "arq": "vozes/10.wav",
+   "cena": "x"
+  }
+ ]
+}

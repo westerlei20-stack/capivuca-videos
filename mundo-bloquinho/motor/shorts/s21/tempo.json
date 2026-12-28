@@ -1,0 +1,101 @@
+{
+ "total": 35.005,
+ "cenas": {
+  "x": [
+   0,
+   35.005
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "Hoje é RICO contra POBRE na virada do Ano Novo!",
+   "ini": 0.6,
+   "fim": 3.894,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "prefeito",
+   "texto": "Eu sou rico! Comprei o maior foguete de ouro da cidade!",
+   "ini": 4.394,
+   "fim": 7.879,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "tuca",
+   "texto": "Eu sou pobre... só tenho uma estrelinha.",
+   "ini": 8.479,
+   "fim": 10.887,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "narr",
+   "texto": "Três, dois, um...",
+   "ini": 11.487,
+   "fim": 13.027,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "narr",
+   "texto": "O foguete de ouro subiu... e caiu fazendo fumaça!",
+   "ini": 13.627,
+   "fim": 17.117,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "prefeito",
+   "texto": "Ué! Cadê os meus fogos?",
+   "ini": 17.717,
+   "fim": 19.577,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "tuca",
+   "texto": "Vem, Prefeito! Tem estrelinha para todo mundo!",
+   "ini": 20.277,
+   "fim": 23.312,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "narr",
+   "texto": "Juntos, eles iluminaram o céu da Cidade Bloquinho!",
+   "ini": 23.912,
+   "fim": 27.204,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  },
+  {
+   "i": 8,
+   "quem": "lili",
+   "texto": "Feliz Ano Novo!",
+   "ini": 27.704,
+   "fim": 29.236,
+   "arq": "vozes/08.wav",
+   "cena": "x"
+  },
+  {
+   "i": 9,
+   "quem": "narr",
+   "texto": "Você escolhia o foguete de ouro ou a estrelinha?",
+   "ini": 29.836,
+   "fim": 32.905,
+   "arq": "vozes/09.wav",
+   "cena": "x"
+  }
+ ]
+}
