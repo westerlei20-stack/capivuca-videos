@@ -23,15 +23,15 @@ Canal: @capivuca (UC5j2mr15lji1dYOpwGXb5RA). Envio pelo vidIQ (3 por dia no plan
 | 30/12 | 12h | Short Imite o porquinho 22 (2wd_pjq0SiY) | programado (enviado 28/12) |
 | 30/12 | 17h | Short Imite a galinha 23 (3qCXghm52zs) | programado (enviado 28/12) |
 | 31/12 | 12h | Short Imite a ovelha 24 (k4AeuZoZnwg) | programado (enviado 28/12) |
+| 31/12 | 17h | Short Na fazendinha 25 (hVFR0tXJzs0) | programado (enviado 29/12) |
+| 01/01 | 12h | Bom Dia 26 (x4HWn_o6W2k), com miniatura | programado (enviado 29/12) |
+| 01/01 | 17h | Short Hora de acordar 27 (sgE43wmzKEg) | programado (enviado 29/12) |
 
 ## Regra do dono (23/12/2026): sem frase escrita na tela. Todo vídeo novo (longo e Shorts) termina com 5 s em que o Nino diz "Não esqueça de curtir nosso vídeo" e a Pipa "e de seguir nosso canal!" (projeto/outro). A descrição do vídeo longo começa com "👍 Não esqueça de deixar seu joinha e seguir nosso canal!". 13, 14 e 15 já têm o final. Versões novas dos Shorts já enviados: 2-arco-iris-v2, 11-short-hora-de-dormir-v2, 12-short-estrelas-v2 (1-cade-o-amarelo-v2 não deu tempo). O dono CONFIRMOU a troca em 23/12: as versões antigas (bcVLMnI2GFs, qQdxgBEgwU0, QzC1cJm9ntw) foram postas como PRIVADAS e não saem; NÃO publique de novo os antigos. As -v2 estão abaixo em "Prontos".
 
-## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 29/12 → 25, 26 (com miniatura mini/bomdia.jpg) e 27; 30/12 → 28, 29 e 30; 31/12 → 31. (22, 23 e 24 enviados em 28/12; limite de 28/12 usado.) O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
+## Prontos, aguardando envio pelo vidIQ (a tarefa envia; não enviar duas vezes). Ordem de envio: 30/12 → 28, 29 e 30; 31/12 → 31. (25, 26 e 27 enviados em 29/12; limite de 29/12 usado.) O limite do vidIQ volta à 0h do Pacífico (05h de Brasília, 08:00 UTC): enviar depois disso.
 | Data | Hora | Arquivo | Título | Descrição (Shorts: + linha da música completa) |
 |---|---|---|---|---|
-| 31/12 | 17h | 25-short-fazendinha.mp4 | Na fazendinha, que alegria! 🚜 Imite os bichos #Shorts | Capivuca | Mu, óinc, có, mé! Cada bichinho tem sua voz. 🐮🐷🐔🐑 A música Na Fazendinha completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #AnimaisDaFazenda #Capivuca |
-| 01/01 | 12h | 26-bom-dia.mp4 (miniatura mini/bomdia.jpg) | Bom Dia! 🌞 Música da Rotina da Manhã para Crianças | Nino e Pipa | Capivuca | 👍 Não esqueça de deixar seu joinha e seguir nosso canal!<br><br>Bom dia, bom dia, o sol acordou! O Nino e a Pipa acordam, espreguiçam, escovam os dentes, lavam o rosto e tomam café da manhã. Música infantil da rotina da manhã, com letra na tela, para cantar e fazer junto: uá, chique, chuá, nham! Para crianças de 2 a 5 anos.<br><br>Inscreva-se na Capivuca para mais músicas com o Nino e a Pipa.<br><br>Vocal: CHiAKi (DiffSinger)<br><br>#MúsicaInfantil #RotinaDaManhã #BomDia #Capivuca |
-| 01/01 | 17h | 27-short-hora-de-acordar.mp4 | Hora de acordar! 🌞 Uá, uá, uá! #Shorts | Capivuca | Abro os olhos devagar, mãos pra cima... agora é a sua vez: uá, uá! 🌞 A Música Bom Dia completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #BomDia #RotinaDaManhã #Capivuca |
 | 02/01 | 12h | 28-short-escove-os-dentes.mp4 | Escove os dentes! 🪥 Chique, chique! #Shorts | Capivuca | Pego a minha escova e escovo dente por dente... agora é a sua vez: chique, chique! 🪥 A Música Bom Dia completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #BomDia #RotinaDaManhã #Capivuca |
 | 02/01 | 17h | 29-short-lave-o-rosto.mp4 | Lave o rostinho! 💧 Chuá, chuá! #Shorts | Capivuca | Água fresquinha na pia... agora é a sua vez: chuá, chuá! 💧 A Música Bom Dia completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #BomDia #RotinaDaManhã #Capivuca |
 | 03/01 | 12h | 30-short-cafe-da-manha.mp4 | Hora do café! 🍎 Nham, nham! #Shorts | Capivuca | Pão, leite e uma maçã... agora é a sua vez: nham, nham! 🍎 A Música Bom Dia completa está no canal Capivuca. Vocal: CHiAKi (DiffSinger) #Shorts #MúsicaInfantil #BomDia #RotinaDaManhã #Capivuca |
@@ -61,3 +61,4 @@ Quando chegar lá, o dono faz sozinho: app YouTube Studio > Ganhar dinheiro > In
 | 26/12/2026 | 14 | 3.728 |
 | 27/12/2026 | 15 | 4.734 |
 | 28/12/2026 | 18 | 5.869 |
+| 29/12/2026 | 19 | 6.444 |
