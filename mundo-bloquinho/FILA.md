@@ -168,3 +168,8 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 - SITUAÇÃO: Shorts com 3 por dia até 01/01; 02/01 tem 2 (falta o 20h = rascunho acima). Longos até 01/01.
 - PRÓXIMOS: 02/01 20h (rascunho shortv-11) | 02/01 12h ep12 (longo) | 03/01 9h/15h/20h: produzir s22, s23, s24 no estilo novo (ou usar short10, shortv-12, shortt-12) | 03/01 12h coletânea.
 - Pasta Desktop\Mundo Bloquinho não estava conectada (sem pastas): mp4 novos não copiados para o computador.
+
+## PEDIDO DO DONO (29/12) — fazer na próxima tarefa diária, ANTES dos envios
+O dono acha as visualizações fracas (menos de 20 por Short) e pensou em trocar nome e estilo. Combinado: NÃO trocar agora; primeiro medir.
+No Studio (Análises / estatísticas de cada Short do estilo novo e dos antigos), anotar para cada Short: visualizações, % "escolheram ver" x "deslizaram", duração média vista / % assistida, inscritos ganhos.
+Depois mandar ao dono (mensagem curta, português simples): quais Shorts foram melhor, se o problema é o começo (muita gente desliza) ou só alcance (quem vê assiste até o fim), e o que mudar nos próximos (gancho, duração, tipo de Short). Registrar os números aqui na FILA.
