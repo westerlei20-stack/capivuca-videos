@@ -188,3 +188,8 @@ Depois mandar ao dono (mensagem curta, português simples): quais Shorts foram m
 - PRODUZIDOS (estilo novo, vozes conferidas no reconhecedor, quadros olhados):
   - short22-noob-pro-escorregador.mp4 (35 s) – NOOB vs PRO no ESCORREGADOR GIGANTE 🛝 – 03/01 09:00 – XYODaXIqaCk – playlist NOOB vs PRO 🔥
   - short23-sombra-monstro.mp4 (33 s) – TEM UM MONSTRO NA PAREDE 👀 – 03/01 15:00 – R7rx1AihWlU – playlist Terror leve 👻
+  - short24-rico-pobre-calor.mp4 (37 s) – RICO vs POBRE no CALOR 💰 – 03/01 20:00 – LeUEffoVG9s – playlist RICO vs POBRE 💰
+- SITUAÇÃO: Shorts programados 3 por dia até 03/01 (30, 31, 01, 02 e 03). 3 envios hoje, sem aviso de limite.
+- Longos: programados até 01/01 (ep11). ep12 (02/01 12h) e coletânea (03/01 12h) NÃO enviados — o pedido atual é só Shorts; enviar se sobrar envio.
+- PRÓXIMOS: 04/01 em diante: produzir s25–s27 (estilo novo, 25–35 s). Prontos antigos aprovados que ainda podem preencher: short10 (Quem pula mais alto no Ano Novo), shortv-12, shortt-11, shortt-12.
+- Pasta Desktop\Mundo Bloquinho: o computador está ligado, mas a pasta não está conectada nesta sessão; mp4 novos não copiados.
