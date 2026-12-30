@@ -6,6 +6,13 @@ Conteúdo para crianças: sim.
 ATENÇÃO: mais de uma sessão pode enviar ao mesmo tempo — confira a lista do Studio logo antes de CADA envio.
 ATENÇÃO: o canal não tem verificação de telefone, então o YouTube limita os envios por dia. Quando aparecer "O limite diário de envios foi alcançado", pare e continue no dia seguinte. NÃO envie de novo o que já está na lista do Studio.
 
+## ONDE POSTAR (a partir de 30/12/2026 — pedido do dono: tudo pela nuvem, sem precisar do PC)
+- Windsor.ai, conta YouTube **302488** (westerlei.51 = Mundo Bloquinho). NUNCA usar 300537 (Capivuca) nem 300620 (Tatu do Tempo).
+- Envio: youtube_upload_video com video_url = link raw do GitHub (https://raw.githubusercontent.com/westerlei20-stack/capivuca-videos/main/mundo-bloquinho/ARQUIVO.mp4), made_for_kids true, privacy_status private, publish_at "AAAA-MM-DDTHH:MM:00-03:00", category_id 20 (Jogos), título/descrição de textos-estilo-novo.md, tags: roblox, historinha roblox, noob vs pro, rico vs pobre, mundo bloquinho, desenho 3d.
+- Playlist: add_video_to_playlist (NOOB vs PRO 🔥 / RICO vs POBRE 💰 / Terror leve 👻) quando der.
+- Plano grátis do Windsor: pode haver limite de envios por dia (zera às 05h de Brasília). Se recusar e o PC estiver ligado, usar o YouTube Studio no navegador integrado (authuser=3) como reserva; se não, deixar para o dia seguinte e avisar o dono se algum dia ficar com menos de 2 Shorts.
+- O YouTube Studio do navegador do PC é só reserva.
+
 ## No ar
 - Episódio 1: Tuca virou prefeito (longo)
 - Short 1: Quem chega primeiro no TROFÉU?
