@@ -173,3 +173,18 @@ APROVADO pelo dono em 26/12/2026 10h18 (estilo novo + postar). Aprovados aguarda
 O dono acha as visualizações fracas (menos de 20 por Short) e pensou em trocar nome e estilo. Combinado: NÃO trocar agora; primeiro medir.
 No Studio (Análises / estatísticas de cada Short do estilo novo e dos antigos), anotar para cada Short: visualizações, % "escolheram ver" x "deslizaram", duração média vista / % assistida, inscritos ganhos.
 Depois mandar ao dono (mensagem curta, português simples): quais Shorts foram melhor, se o problema é o começo (muita gente desliza) ou só alcance (quem vê assiste até o fim), e o que mudar nos próximos (gancho, duração, tipo de Short). Registrar os números aqui na FILA.
+
+## 30/12 ~14h–16h (Brasília) — tarefa diária
+- Studio conferido: Shorts 30/12 = 3 (9h, 15h, 20h) | 31/12 = 3 | 01/01 = 3 | 02/01 = 2 + o rascunho do shortv-11.
+- Rascunho shortv-11 (VAMOS PLANTAR UMA ÁRVORE! Historinha completa) programado 02/01 20:00 – k64UNW5LphI. Agora 02/01 tem 3.
+- ESTATÍSTICAS (pedido do dono 29/12; últimos 28 dias até 29/12, canal todo):
+  - 114 visualizações no total (Shorts: 37), +1 inscrito. Duração média 0:22, 44,8% assistido.
+  - Shorts: 56,7% continuaram assistindo x 43,3% deslizaram.
+  - De onde vêm as visualizações dos Shorts: páginas do canal 59,5% | pesquisa 32,4% | FEED DOS SHORTS só 5,4% | outros 2,7%.
+  - Por Short (visualizações / % assistido): Troféu 8 / 41% | Sorvete sumido (vertical 56 s) 8 / 45% | Casa assombrada 5 / 92% | Mais alto 4 / 105% | Piquenique vertical 2 / 72% | Esconde-esconde 2 / –.
+  - Longos: Corrida de carrinhos 44 / 47% | Tuca prefeito 16 / 34% | Presente gigante 9 / 55%.
+  - CONCLUSÃO: o problema é ALCANCE (o YouTube quase não mostra no feed dos Shorts), não o começo: quem vê costuma ficar. Os Shorts curtos (25–30 s) do estilo novo são vistos quase até o fim (92–105%); as "historinhas completas" verticais de 45–56 s ficam abaixo de 50%.
+  - MUDAR: Shorts de 25–35 s; mais terror leve e NOOB vs PRO; parar os "Amanhã às 12h" e as "Historinha completa" verticais; gancho com ação já no 1º segundo.
+- PRODUZIDOS (estilo novo, vozes conferidas no reconhecedor, quadros olhados):
+  - short22-noob-pro-escorregador.mp4 (35 s) – NOOB vs PRO no ESCORREGADOR GIGANTE 🛝 – 03/01 09:00 – XYODaXIqaCk – playlist NOOB vs PRO 🔥
+  - short23-sombra-monstro.mp4 (33 s) – TEM UM MONSTRO NA PAREDE 👀 – 03/01 15:00 – R7rx1AihWlU – playlist Terror leve 👻
