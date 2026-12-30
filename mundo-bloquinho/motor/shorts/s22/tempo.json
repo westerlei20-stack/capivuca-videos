@@ -1,0 +1,101 @@
+{
+ "total": 34.6,
+ "cenas": {
+  "x": [
+   0,
+   34.6
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "NOOB vs PRO no ESCORREGADOR GIGANTE!",
+   "ini": 0.6,
+   "fim": 3.468,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "lili",
+   "texto": "Eu sou PRO! Olha como se faz!",
+   "ini": 3.968,
+   "fim": 6.102,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "narr",
+   "texto": "A Lili desceu retinha e caiu certinho na piscina de bolinhas!",
+   "ini": 6.602,
+   "fim": 10.594,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "tuca",
+   "texto": "Agora é a minha vez! Eu sou NOOB... mas eu vou tentar!",
+   "ini": 11.194,
+   "fim": 14.477,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "narr",
+   "texto": "O Tuca desceu de costas, rodou... e voou longe!",
+   "ini": 14.977,
+   "fim": 18.138,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "tuca",
+   "texto": "Socorro! Eu não sei parar!",
+   "ini": 18.638,
+   "fim": 20.545,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "narr",
+   "texto": "Tibum! Caiu de cabeça na piscina do Biscoito!",
+   "ini": 21.145,
+   "fim": 24.213,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "lili",
+   "texto": "Tuca, você está bem?",
+   "ini": 24.913,
+   "fim": 26.647,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  },
+  {
+   "i": 8,
+   "quem": "tuca",
+   "texto": "Estou ótimo! Vamos de novo?",
+   "ini": 27.147,
+   "fim": 29.233,
+   "arq": "vozes/08.wav",
+   "cena": "x"
+  },
+  {
+   "i": 9,
+   "quem": "narr",
+   "texto": "E você? Descia como NOOB ou como PRO?",
+   "ini": 29.833,
+   "fim": 32.5,
+   "arq": "vozes/09.wav",
+   "cena": "x"
+  }
+ ]
+}

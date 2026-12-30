@@ -1,0 +1,110 @@
+{
+ "total": 36.653,
+ "cenas": {
+  "x": [
+   0,
+   36.653
+  ]
+ },
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "RICO vs POBRE no dia de CALOR!",
+   "ini": 0.6,
+   "fim": 3.17,
+   "arq": "vozes/00.wav",
+   "cena": "x"
+  },
+  {
+   "i": 1,
+   "quem": "prefeito",
+   "texto": "Eu sou rico! Tenho uma piscina de ouro e uma boia de ouro!",
+   "ini": 3.67,
+   "fim": 7.278,
+   "arq": "vozes/01.wav",
+   "cena": "x"
+  },
+  {
+   "i": 2,
+   "quem": "tuca",
+   "texto": "Eu sou pobre... só tenho uma mangueira.",
+   "ini": 7.878,
+   "fim": 10.214,
+   "arq": "vozes/02.wav",
+   "cena": "x"
+  },
+  {
+   "i": 3,
+   "quem": "narr",
+   "texto": "O Prefeito pulou com a boia de ouro...",
+   "ini": 10.814,
+   "fim": 13.38,
+   "arq": "vozes/03.wav",
+   "cena": "x"
+  },
+  {
+   "i": 4,
+   "quem": "narr",
+   "texto": "Mas o ouro é pesado! A boia afundou!",
+   "ini": 13.88,
+   "fim": 16.522,
+   "arq": "vozes/04.wav",
+   "cena": "x"
+  },
+  {
+   "i": 5,
+   "quem": "prefeito",
+   "texto": "Socorro! Me ajuda!",
+   "ini": 17.122,
+   "fim": 18.706,
+   "arq": "vozes/05.wav",
+   "cena": "x"
+  },
+  {
+   "i": 6,
+   "quem": "narr",
+   "texto": "O Tuca jogou a mangueira e puxou o Prefeito!",
+   "ini": 19.406,
+   "fim": 22.499,
+   "arq": "vozes/06.wav",
+   "cena": "x"
+  },
+  {
+   "i": 7,
+   "quem": "prefeito",
+   "texto": "Obrigado, Tuca! Me dá um banho de mangueira?",
+   "ini": 23.099,
+   "fim": 25.887,
+   "arq": "vozes/07.wav",
+   "cena": "x"
+  },
+  {
+   "i": 8,
+   "quem": "narr",
+   "texto": "E todo mundo se refrescou junto!",
+   "ini": 26.487,
+   "fim": 28.906,
+   "arq": "vozes/08.wav",
+   "cena": "x"
+  },
+  {
+   "i": 9,
+   "quem": "lili",
+   "texto": "Eba! Água geladinha!",
+   "ini": 29.406,
+   "fim": 31.086,
+   "arq": "vozes/09.wav",
+   "cena": "x"
+  },
+  {
+   "i": 10,
+   "quem": "narr",
+   "texto": "Você escolhia a boia de ouro ou a mangueira?",
+   "ini": 31.686,
+   "fim": 34.553,
+   "arq": "vozes/10.wav",
+   "cena": "x"
+  }
+ ]
+}
