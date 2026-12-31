@@ -35,9 +35,9 @@ Envio extra (testado em 30/12/2026): Buffer (canal Capivuca 6b347338ff36e1dda237
 | 02/01 | 12h | Short Escove os dentes 28 (oZ3_-_S5AIc) | programado (enviado 30/12) |
 | 02/01 | 17h | Short Lave o rostinho 29 (ST2FWIC7hCQ) | programado (enviado 30/12) |
 | 03/01 | 12h | Short Hora do café 30 (Zlhxws_1yQM) | programado (enviado 30/12) |
-| 03/01 | 17h | Short Bom dia 31 | programado (enviado 31/12) |
-| 04/01 | 12h | Short Guarde a bola 33 | programado (enviado 31/12) |
-| 04/01 | 19h | Vamos Guardar os Brinquedos 32, com miniatura | programado (enviado 31/12) |
+| 03/01 | 17h | Short Bom dia 31 (_fQOwwk6DmI) | programado (enviado 31/12) |
+| 04/01 | 12h | Short Guarde a bola 33 (smxm-M7iKak) | programado (enviado 31/12) |
+| 04/01 | 19h | Vamos Guardar os Brinquedos 32 (ZIr4Auuseuk), com miniatura | programado (enviado 31/12) |
 
 ## Finais falados (sem frase escrita na tela, sem faixa, sem legenda)
 - VÍDEO LONGO (23/12/2026): termina com 5 s em que o Nino diz "Não esqueça de curtir nosso vídeo" e a Pipa "e de seguir nosso canal!" (projeto/outro/outro.py, arquivo oh.mp4).
