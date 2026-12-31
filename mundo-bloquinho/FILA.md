@@ -200,3 +200,10 @@ Depois mandar ao dono (mensagem curta, português simples): quais Shorts foram m
 - Longos: programados até 01/01 (ep11). ep12 (02/01 12h) e coletânea (03/01 12h) NÃO enviados — o pedido atual é só Shorts; enviar se sobrar envio.
 - PRÓXIMOS: 04/01 em diante: produzir s25–s27 (estilo novo, 25–35 s). Prontos antigos aprovados que ainda podem preencher: short10 (Quem pula mais alto no Ano Novo), shortv-12, shortt-11, shortt-12.
 - Pasta Desktop\Mundo Bloquinho: o computador está ligado, mas a pasta não está conectada nesta sessão; mp4 novos não copiados.
+
+## 31/12/2026 — CANAL PARADO (pedido do dono: "não é para ser postado mais nada neste")
+- Tarefas diárias desligadas: "Mundo Bloquinho diário" (PC) e "Mundo Bloquinho diário (nuvem)". NÃO produzir nem enviar nada.
+- Cancelando os programados pelo Windsor (conta 302488; limite grátis 10 ações/dia para a conta toda):
+  - Privado (sem agendamento): oLwRRT17VyU.
+  - Não listado (agendamento apagado; falta passar para privado): 0oCRXlBkAOE (ep10), nFaZ2pEXPwY, hZzx8zXSP_s, Hlxb_qEpaeY, 2Ak1d2kIF78 (ep11), ICa4pmqtaGo, pSk5GjJQGcM.
+  - AINDA PROGRAMADOS (limite acabou): STx62m1rdwQ, WUOxqcpu3bM, k64UNW5LphI (02/01) e XYODaXIqaCk, R7rx1AihWlU, LeUEffoVG9s (03/01). Lembrete em 01/01 05h20 para cancelar.
