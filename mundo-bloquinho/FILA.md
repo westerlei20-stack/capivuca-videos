@@ -210,3 +210,5 @@ Depois mandar ao dono (mensagem curta, português simples): quais Shorts foram m
 - 01/01 05h20: os 6 que ainda estavam programados (STx62m1rdwQ, WUOxqcpu3bM, k64UNW5LphI, XYODaXIqaCk, R7rx1AihWlU, LeUEffoVG9s) passados para NÃO LISTADO — NENHUM vídeo do canal está mais programado.
 - 01/01: passados para PRIVADO: 0oCRXlBkAOE, nFaZ2pEXPwY, hZzx8zXSP_s (junto com oLwRRT17VyU de 31/12).
 - Ainda NÃO LISTADOS (passar para privado; lembrete 02/01 05h20): Hlxb_qEpaeY, 2Ak1d2kIF78, ICa4pmqtaGo, pSk5GjJQGcM, STx62m1rdwQ, WUOxqcpu3bM, k64UNW5LphI, XYODaXIqaCk, R7rx1AihWlU, LeUEffoVG9s.
+- 02/01 05h20: o Windsor não tem mais a conta 302488 (Mundo Bloquinho foi desligada de lá). Nada foi mudado hoje e a limpeza automática PAROU (sem novos lembretes).
+  Os 10 acima continuam NÃO LISTADOS, sem agendamento: não aparecem no canal. Se o dono quiser, passa para Privado pelo app YouTube Studio (conta westerlei.51).
